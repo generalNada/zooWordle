@@ -293,15 +293,15 @@ my_list = {
     'WHINE',
     'WHINY', 'WHIRL', 'WHISK', 'WHITE', 'WHOLE', 'WHOOP', 'WHOSE', 'WIDEN', 'WIDER', 'WIDTH', 
     'WIELD', 'WIMPY',
-    'WINCE', 'WINDY', 'WISER', 'WISPY', 'WITTY', 'WOKEN', 'WOMAN', 'WOMEN', 'WOOER', 'WORDY', 
-    'WORLD', 'WORRY', 'WORSE',
+    'WINCE', 'WINDY', 'WISER', 'WISPY', 'WITTY', 'WOKEN', 'WOMAN', 'WOMEN', 'WOOER', 'WOOZY', 
+    'WORDY', 'WORLD', 'WORRY', 'WORSE',
     'WORST', 'WOULD', 'WOUND', 'WOVEN', 'WRATH', 'WREAK', 'WRECK', 'WREST', 'WRIST', 'WRITE', 
     'WRONG', 
     'WROTE', 'WRUNG', 'YACHT', 'YAHOO', 'YEARN', 'YEAST', 'YODEL', 'YIELD', 'YOUNG', 'YOUTH', 
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'SHEAF'
+word_to_find = 'WOOZY'
 
 
 if word_to_find in my_list:
