@@ -1276,7 +1276,7 @@ export const fixedWordsLarge = [
     'WOADS', 'WOALD', 'WOCKS', 'WODGE', 'WOFUL', 'WOJUS', 'WOKEN', 'WOKER', 'WOKKA', 'WOLDS',
     'WOLFS', 'WOLLY', 'WOLVE', 'WOMAN', 'WOMBS', 'WOMBY', 'WOMEN', 'WOMYN', 'WONGA', 'WONGI',
     'WONKS', 'WONKY', 'WONTS', 'WOODS', 'WOODY', 'WOOED', 'WOOER', 'WOOFS', 'WOOFY', 'WOOLD',
-    'WOOLS', 'WOOLY', 'WOONS', 'WOOPS', 'WOOPY', 'WOOSE', 'WOOSH', 'WOOTZ', 'WOOZY', 'WORDS',
+    'WOOLS', 'WOOLY', 'WOONS', 'WOOPS', 'WOOPY', 'WOOSE', 'WOOSH', 'WOOTZ', 'WORDS',
     'WORDY', 'WORKS', 'WORLD', 'WORMS', 'WORMY', 'WORRY', 'WORSE', 'WORST', 'WORTH', 'WORTS',
     'WOULD', 'WOUND', 'WOVEN', 'WOWED', 'WOWEE', 'WOXEN', 'WRACK', 'WRANG', 'WRAPS', 'WRAPT',
     'WRAST', 'WRATE', 'WRATH', 'WRAWL', 'WREAK', 'WRECK', 'WRENS', 'WREST', 'WRICK', 'WRIED',
@@ -3151,7 +3151,7 @@ export const dailyWordsLarge = [
     'WOADS', 'WOALD', 'WOCKS', 'WODGE', 'WOFUL', 'WOJUS', 'WOKEN', 'WOKER', 'WOKKA', 'WOLDS',
     'WOLFS', 'WOLLY', 'WOLVE', 'WOMAN', 'WOMBS', 'WOMBY', 'WOMYN', 'WONGA', 'WONGI',
     'WONKS', 'WONKY', 'WONTS', 'WOODS', 'WOODY', 'WOOED', 'WOOER', 'WOOFS', 'WOOFY', 'WOOLD',
-    'WOOLS', 'WOOLY', 'WOONS', 'WOOPS', 'WOOPY', 'WOOSE', 'WOOSH', 'WOOTZ', 'WOOZY', 'WORDS',
+    'WOOLS', 'WOOLY', 'WOONS', 'WOOPS', 'WOOPY', 'WOOSE', 'WOOSH', 'WOOTZ', 'WORDS',
     'WORDY', 'WORKS', 'WORLD', 'WORMS', 'WORMY', 'WORRY', 'WORSE', 'WORST', 'WORTH', 'WORTS',
     'WOULD', 'WOUND', 'WOVEN', 'WOWED', 'WOWEE', 'WOXEN', 'WRACK', 'WRANG', 'WRAPS', 'WRAPT',
     'WRAST', 'WRATE', 'WRATH', 'WRAWL', 'WREAK', 'WRENS', 'WRICK', 'WRIED',
@@ -26593,6 +26593,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "WOOZY", 
+        gameDate: "11/28/26",
+        myScore: 4,
+        wordNumber: 1988,
+        guess_1: "LEANT",
+        guess_2: "HOCUS",
+        guess_3: "WOODY",
+        guess_4: "WOOZY",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26612,7 +26623,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("November 27, 2026: Trump sux dykk000000000! SHEAF")
+console.log("November 28, 2026: Trump sux dykk000000000! WOOZY")
 
 console.log(wordleWords)
 
