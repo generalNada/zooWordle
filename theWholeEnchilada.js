@@ -1774,7 +1774,7 @@ export const dailyWordsSmall = [
 'PADDY', 'PAGAN', 'PAINT', 'PALER', 'PALSY', 'PANEL', 'PANIC', 'PANSY', 'PAPAL', 'PAPER',
 'PARER', 'PARRY', 'PARSE', 'PARTY', 'PASTA', 'PASTE', 'PASTY', 'PATCH', 'PATIO',
 'PATSY', 'PATTY', 'PAUSE', 'PAYEE', 'PAYER', 'PEACE', 'PEACH', 'PEARL', 'PECAN', 'PEDAL',
-'PENCE', 'PENNE', 'PEONY', 'PEPPY', 'PERCH', 'PERIL', 'PERKY', 'PESKY', 'PESTO',
+'PENCE', 'PENNE', 'PEPPY', 'PERCH', 'PERIL', 'PERKY', 'PESKY', 'PESTO',
 'PETAL', 'PETTY', 'PHASE', 'PHONE', 'PHONY', 'PHOTO', 'PIANO', 'PICKY', 'PIECE', 'PIETY',
 'PIGGY', 'PILOT', 'PINCH', 'PINEY', 'PINKY', 'PINTO', 'PIOUS', 'PIPER', 'PIQUE', 'PITCH',
 'PITHY', 'PIVOT', 'PIXEL', 'PIXIE', 'PLACE', 'PLAID', 'PLAIN', 'PLAIT', 'PLANE',
@@ -2699,7 +2699,7 @@ export const dailyWordsLarge = [
     'PEEPE', 'PEEPS', 'PEERS', 'PEERY', 'PEGGY', 'PEGHS', 'PEINS', 'PEISE', 'PEIZE',
     'PEKAN', 'PEKES', 'PEKIN', 'PEKOE', 'PELAS', 'PELAU', 'PELES', 'PELFS', 'PELLS', 'PELMA',
     'PELON', 'PELTA', 'PELTS', 'PENCE', 'PENDS', 'PENDU', 'PENED', 'PENES', 'PENGO',
-    'PENIE', 'PENIS', 'PENKS', 'PENNA', 'PENNE', 'PENNI', 'PENTS', 'PEONS', 'PEONY',
+    'PENIE', 'PENIS', 'PENKS', 'PENNA', 'PENNE', 'PENNI', 'PENTS', 'PEONS', 
     'PEPLA', 'PEPOS', 'PEPPY', 'PEPSI', 'PERAI', 'PERCE', 'PERCH', 'PERCS', 'PERDU', 'PERDY',
     'PEREA', 'PERES', 'PERIL', 'PERIS', 'PERKS', 'PERMS', 'PERNS', 'PEROG', 'PERPS',
     'PERRY', 'PERSE', 'PERST', 'PERTS', 'PERVE', 'PERVO', 'PERVS', 'PERVY', 'PESKY', 'PESOS',
@@ -26604,6 +26604,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "PEONY", 
+        gameDate: "11/29/26",
+        myScore: 3,
+        wordNumber: 1989,
+        guess_1: "CLEAT",
+        guess_2: "GROPE",
+        guess_3: "PEONY",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26623,7 +26634,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("November 28, 2026: Trump sux dykk000000000! WOOZY")
+console.log("November 29, 2026: Trump sux dykk000000000! PEONY")
 
 console.log(wordleWords)
 
