@@ -295,13 +295,13 @@ my_list = {
     'WIELD', 'WIMPY',
     'WINCE', 'WINDY', 'WISER', 'WISPY', 'WITTY', 'WOKEN', 'WOMAN', 'WOMEN', 'WOOER', 'WOOZY', 
     'WORDY', 'WORLD', 'WORRY', 'WORSE',
-    'WORST', 'WOULD', 'WOUND', 'WOVEN', 'WRATH', 'WREAK', 'WRECK', 'WREST', 'WRIST', 'WRITE', 
-    'WRONG', 
+    'WORST', 'WORTH', 'WOULD', 'WOUND', 'WOVEN', 'WRATH', 'WREAK', 'WRECK', 'WREST', 'WRIST', 
+    'WRITE', 'WRONG', 
     'WROTE', 'WRUNG', 'YACHT', 'YAHOO', 'YEARN', 'YEAST', 'YODEL', 'YIELD', 'YOUNG', 'YOUTH', 
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'WOOZY'
+word_to_find = 'WORTH'
 
 
 if word_to_find in my_list:
