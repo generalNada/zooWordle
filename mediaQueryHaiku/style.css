@@ -3466,12 +3466,18 @@ body {
 }
  
 .whole-box-552 {
-  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEW1qXT_2RJH4SmS8mfB53W0Xsf1lpsHTtA&s=10);
+  background-image: url(https://a.ltrbxd.com/resized/sm/upload/ku/b2/jw/5q/the-honeymoon-killers-1200-1200-675-675-crop-000000.jpg?v=c888baeabb);
   background-size: fit-content;
   padding: 0.55rem;
 }
  
 .whole-box-553 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEW1qXT_2RJH4SmS8mfB53W0Xsf1lpsHTtA&s=10);
+  background-size: fit-content;
+  padding: 0.55rem;
+}
+
+.whole-box-554 {
   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDtEXWIeF_Jn0qzy2_UxfZC-k-TPlVBPl3OQ&s);
   background-size: fit-content;
   padding: 0.55rem;
@@ -10567,6 +10573,15 @@ body {
 .line-553c {
   background-color: rgb(22, 12, 111);
   color: rgb(210, 111, 20);
+  font-style: italic;
+  opacity: 0.77;
+}
+
+.line-554a,
+.line-554b,
+.line-554c {
+  background-color: rgb(18, 207, 195);
+  color: rgb(9, 83, 78);
   font-style: italic;
   opacity: 0.77;
 }
