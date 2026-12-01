@@ -63,11 +63,11 @@ unused_list = [
     "URINE", "UTILE", "VALOR", "VAPOR", "VAUNT", "VERSE", "VERSO", "VICAR", "VIGIL",
     "VIRUS", "VISTA", "VOMIT", "WAIVE", "WARTY",
     "WELCH", "WELSH", "WIDOW", "WIGHT", "WILLY", 
-    "WINCH", "WOODY", "WOOLY", "WORTH", "WRACK",
+    "WINCH", "WOODY", "WOOLY", "WRACK",
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'PEONY'
+word = 'WORTH'
 
 
 if word in unused_list:
