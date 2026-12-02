@@ -970,7 +970,7 @@ export const fixedWordsLarge = [
     'SANSA', 'SANTO', 'SANTS', 'SAOLA', 'SAPAN', 'SAPID', 'SAPOR', 'SAPPY', 'SARAN', 'SARDS',
     'SARED', 'SAREE', 'SARGE', 'SARGO', 'SARIN', 'SARIS', 'SARKS', 'SARKY', 'SAROD', 'SAROS',
     'SARUS', 'SASER', 'SASIN', 'SASSE', 'SASSY', 'SATAI', 'SATAY', 'SATED', 'SATEM', 'SATES',
-    'SATIN', 'SATIS', 'SATYR', 'SAUBA', 'SAUCE', 'SAUCH', 'SAUCY', 'SAUGH', 'SAULS', 'SAULT',
+    'SATIN', 'SATIS', 'SATYR', 'SAUBA', 'SAUCH', 'SAUCY', 'SAUGH', 'SAULS', 'SAULT',
     'SAUNA', 'SAUNT', 'SAURY', 'SAUTE', 'SAUTS', 'SAVED', 'SAVER', 'SAVES', 'SAVEY', 'SAVIN',
     'SAVOR', 'SAVOY', 'SAVVY', 'SAWAH', 'SAWED', 'SAWER', 'SAXES', 'SAYED', 'SAYER', 'SAYID',
     'SAYNE', 'SAYON', 'SAYST', 'SAZES', 'SCABS', 'SCADS', 'SCAFF', 'SCAGS', 'SCAIL', 'SCALA',
@@ -1529,7 +1529,7 @@ export const combinedWords = [
     'ROVER', 'ROWDY', 'ROWER', 'ROYAL', 'RUDDY', 'RUDER', 'RUGBY', 'RULER', 'RUMBA', 'RUMOR',
     'RUNNY',
     'RUPEE', 'RURAL', 'RUSTY', 'SADLY', 'SAFER', 'SAINT', 'SALAD', 'SALLY', 'SALON', 'SALSA',
-    'SALTY', 'SALVE', 'SALVO', 'SANDY', 'SANER', 'SAPPY', 'SASSY', 'SATIN', 'SATYR', 'SAUCE',
+    'SALTY', 'SALVE', 'SALVO', 'SANDY', 'SANER', 'SAPPY', 'SASSY', 'SATIN', 'SATYR', 
     'SAUCY', 'SAUNA', 'SAUTE', 'SAVOR', 'SAVOY', 'SAVVY', 'SCALD', 'SCALE', 'SCALP', 'SCALY',
     'SCAMP', 'SCANT', 'SCARE', 'SCARF', 'SCARY', 'SCENE', 'SCENT', 'SCION', 'SCOFF', 'SCOLD',
     'SCONE', 'SCOOT', 'SCOOP', 'SCOPE', 'SCORE', 'SCORN', 'SCOUR', 'SCOUT', 'SCOWL', 'SCRAM', 
@@ -1800,7 +1800,7 @@ export const dailyWordsSmall = [
 'ROGER', 'ROGUE', 'ROOMY', 'ROTOR', 'ROUGE', 'ROUGH', 'ROUND', 'ROUSE', 'ROUST', 'ROUTE',
 'ROVER', 'ROWDY', 'ROWER', 'ROYAL', 'RUDDY', 'RUDER', 'RUGBY', 'RUMBA', 'RUMOR',
 'RUPEE', 'RUSTY', 'SADLY', 'SAFER', 'SAINT', 'SALAD', 'SALLY', 'SALON', 'SALSA',
-'SALTY', 'SALVE', 'SALVO', 'SANER', 'SAPPY', 'SASSY', 'SATYR', 'SAUCE',
+'SALTY', 'SALVE', 'SALVO', 'SANER', 'SAPPY', 'SASSY', 'SATYR', 
 'SAUCY', 'SAUNA', 'SAUTE', 'SAVOR', 'SAVOY', 'SAVVY', 'SCALD', 'SCALE', 'SCALP', 'SCALY',
 'SCAMP', 'SCANT', 'SCARE', 'SCARF', 'SCARY', 'SCENT', 'SCION', 'SCOFF', 'SCOLD',
 'SCONE', 'SCOPE', 'SCORE', 'SCORN', 'SCOUR', 'SCOUT', 'SCOWL', 'SCRAM', 'SCRAP',
@@ -2847,7 +2847,7 @@ export const dailyWordsLarge = [
     'SANSA', 'SANTO', 'SANTS', 'SAOLA', 'SAPAN', 'SAPID', 'SAPOR', 'SAPPY', 'SARAN', 'SARDS',
     'SARED', 'SAREE', 'SARGE', 'SARGO', 'SARIN', 'SARIS', 'SARKS', 'SARKY', 'SAROD', 'SAROS',
     'SARUS', 'SASER', 'SASIN', 'SASSE', 'SASSY', 'SATAI', 'SATAY', 'SATED', 'SATEM', 'SATES',
-    'SATIS', 'SATYR', 'SAUBA', 'SAUCE', 'SAUCH', 'SAUCY', 'SAUGH', 'SAULS', 'SAULT',
+    'SATIS', 'SATYR', 'SAUBA', 'SAUCH', 'SAUCY', 'SAUGH', 'SAULS', 'SAULT',
     'SAUNA', 'SAUNT', 'SAURY', 'SAUTE', 'SAUTS', 'SAVED', 'SAVER', 'SAVES', 'SAVEY', 'SAVIN',
     'SAVOR', 'SAVOY', 'SAVVY', 'SAWAH', 'SAWED', 'SAWER', 'SAXES', 'SAYED', 'SAYER', 'SAYID',
     'SAYNE', 'SAYON', 'SAYST', 'SAZES', 'SCABS', 'SCADS', 'SCAFF', 'SCAGS', 'SCAIL', 'SCALA',
@@ -26645,7 +26645,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("November 30, 2026: Trump sux dykk000000000! WORTH")
+console.log("November 1, 2026: Trump sux dykk000000000! SAUCE")
 
 console.log(wordleWords)
 
