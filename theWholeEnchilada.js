@@ -1390,7 +1390,7 @@ export const combinedWords = [
     'DETOX', 'DEUCE', 'DEVIL', 'DIARY', 'DICEY', 'DIGIT', 'DILLY', 'DIMLY', 'DINER', 'DINGO',
     'DINGY', 'DIODE', 'DIRGE', 'DIRTY', 'DISCO', 'DITCH', 'DITTO', 'DITTY', 'DIVAN', 'DIVER',
     'DIVOT', 'DIZZY', 'DODGE', 'DODGY', 'DOGMA', 'DOING', 'DOLLY', 'DONOR', 'DONUT', 'DOPEY', 
-    'DOUBT',
+    'DORKY','DOUBT',
     'DOUGH', 'DOWDY', 'DOWEL', 'DOWNY', 'DOWRY', 'DOZEN', 'DRAFT', 'DRAIN', 'DRAKE', 'DRAMA',
     'DRANK', 'DRAPE', 'DRAWL', 'DRAWN', 'DREAD', 'DREAM', 'DRECK', 'DRESS', 'DRIED', 'DRIER', 
     'DRIFT',
@@ -2182,7 +2182,7 @@ export const dailyWordsLarge = [
     'DONNE', 'DONNY', 'DONOR', 'DONSY', 'DONUT', 'DOOBS', 'DOOCE', 'DOODY', 'DOOKS', 'DOOLE',
     'DOOLS', 'DOOLY', 'DOOMS', 'DOOMY', 'DOONA', 'DOORN', 'DOORS', 'DOOZY', 'DOPAS', 'DOPED',
     'DOPER', 'DOPES', 'DOPEY', 'DORAD', 'DORBA', 'DORBS', 'DOREE', 'DORES', 'DORIC', 'DORIS',
-    'DORKS', 'DORKY', 'DORMS', 'DORMY', 'DORPS', 'DORRS', 'DORSA', 'DORSE', 'DORTS', 'DORTY',
+    'DORKS', 'DORMS', 'DORMY', 'DORPS', 'DORRS', 'DORSA', 'DORSE', 'DORTS', 'DORTY',
     'DOSAI', 'DOSAS', 'DOSED', 'DOSEH', 'DOSER', 'DOSES', 'DOSHA', 'DOTAL', 'DOTED', 'DOTER',
     'DOTES', 'DOTTY', 'DOUAR', 'DOUBT', 'DOUCE', 'DOUCS', 'DOUGH', 'DOUKS', 'DOULA', 'DOUMA',
     'DOUMS', 'DOUPS', 'DOURA', 'DOUSE', 'DOUTS', 'DOVED', 'DOVEN', 'DOVER', 'DOVES', 'DOVIE',
@@ -26637,6 +26637,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "DORKY", 
+        gameDate: "12/2/26",
+        myScore: 4,
+        wordNumber: 1992,
+        guess_1: "CROUP",
+        guess_2: "TONER",
+        guess_3: "LORDY",
+        guess_4: "DORKY",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26656,7 +26667,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 1, 2026: Trump sux dykk000000000! SAUCE")
+console.log("December 2, 2026: Trump sux dykk000000000! DORKY")
 
 console.log(wordleWords)
 
