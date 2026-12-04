@@ -1789,7 +1789,7 @@ export const dailyWordsSmall = [
 'QUART',
 'QUASH', 'QUASI', 'QUEEN', 'QUERY', 'QUEST', 'QUEUE', 'QUICK', 'QUIET',
 'QUILL', 'QUILT', 'QUIRK', 'QUITE', 'QUOTA', 'QUOTE', 'QUOTH', 'RABBI', 'RABID', 'RACER',
-'RADAR', 'RADII', 'RADIO', 'RAINY', 'RAISE', 'RAJAH', 'RALLY', 'RALPH', 'RAMEN', 'RANCH',
+'RADII', 'RADIO', 'RAINY', 'RAISE', 'RAJAH', 'RALLY', 'RALPH', 'RAMEN', 'RANCH',
 'RANGE', 'RAPID', 'RARER', 'RASPY', 'RATIO', 'RATTY', 'RAVEN', 'RAYON', 'RAZOR',
 'REACH', 'REACT', 'READY', 'REALM', 'REARM', 'REBAR', 'REBEL', 'REBUS', 'REBUT', 'RECAP',
 'RECUR', 'RECUT', 'REEDY', 'REFER', 'REFIT', 'REGAL', 'REIGN', 'RELAX', 'RELAY',
@@ -2771,7 +2771,7 @@ export const dailyWordsLarge = [
     'QUIMS', 'QUINA', 'QUINE', 'QUINO', 'QUINS', 'QUINT', 'QUIPO', 'QUIPS', 'QUIPU', 'QUIRE',
     'QUIRK', 'QUIRT', 'QUIST', 'QUITE', 'QUITS', 'QUOAD', 'QUODS', 'QUOIF', 'QUOIN', 'QUOIT',
     'QUOLL', 'QUONK', 'QUOPS', 'QUOTA', 'QUOTE', 'QUOTH', 'QURSH', 'QUYTE', 'RABAT', 'RABBI',
-    'RABIC', 'RABID', 'RABIS', 'RACED', 'RACER', 'RACES', 'RACHE', 'RACKS', 'RACON', 'RADAR',
+    'RABIC', 'RABID', 'RABIS', 'RACED', 'RACER', 'RACES', 'RACHE', 'RACKS', 'RACON', 
     'RADGE', 'RADII', 'RADIO', 'RADIX', 'RADON', 'RAFFS', 'RAFTS', 'RAGAS', 'RAGDE', 'RAGED',
     'RAGEE', 'RAGER', 'RAGES', 'RAGGA', 'RAGGS', 'RAGGY', 'RAGIS', 'RAGUS', 'RAHED', 'RAHUI',
     'RAIAS', 'RAIDS', 'RAIKS', 'RAILE', 'RAILS', 'RAINE', 'RAINS', 'RAINY', 'RAIRD', 'RAISE',
@@ -26648,6 +26648,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "RADAR", 
+        gameDate: "12/3/26",
+        myScore: 4,
+        wordNumber: 1993,
+        guess_1: "CLEAT",
+        guess_2: "RADON",
+        guess_3: "RASPY",
+        guess_4: "RADAR",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26667,7 +26678,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 2, 2026: Trump sux dykk000000000! DORKY")
+console.log("December 3, 2026: Trump sux dykk000000000! RADAR")
 
 console.log(wordleWords)
 
