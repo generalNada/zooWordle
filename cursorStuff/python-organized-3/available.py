@@ -20,7 +20,7 @@ unused_list = [
     "EDICT", "EKING", "ELECT", "ELIDE", "ENEMY", 
     "ERECT", "ESTER", "EVICT", "EXPEL", "EYING", "FAIRY", "FANNY", "FATAL",
     "FATTY", "FAUNA", "FECAL", "FELLA", "FELON", "FEMME", "FEMUR", "FETAL", "FETUS",
-    "FICUS", "FIGHT", "FILER", "FILMY", "FLACK", "FLECK", "FLEET", "FLIER",
+    "FICUS", "FILER", "FILMY", "FLACK", "FLECK", "FLEET", "FLIER",
     "FLUID", "FLUSH", "FRAUD", "FREED", "FREER", "FRIAR", "FRISK", "FUDGE", "FUROR", "FURRY",
     "FUSSY", "GABLE", "GAILY", "GASSY", "GATOR", "GAYER", "GAYLY", "GAZER", 
     "GIPSY", "GIRLY", "GIVER", "GODLY", "GOLLY", "GONAD", "GOURD", "GRAZE",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'RADAR'
+word = 'FIGHT'
 
 
 if word in unused_list:
