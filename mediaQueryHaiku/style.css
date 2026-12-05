@@ -3490,12 +3490,18 @@ body {
 }
 
 .whole-box-556 {
-  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEW1qXT_2RJH4SmS8mfB53W0Xsf1lpsHTtA&s=10);
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKb7__sOSors0k9yt7zOc_cn_qtkF3xQBrdigWQIKZ_Q&s=10);
   background-size: fit-content;
   padding: 0.55rem;
 }
 
 .whole-box-557 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEW1qXT_2RJH4SmS8mfB53W0Xsf1lpsHTtA&s=10);
+  background-size: fit-content;
+  padding: 0.55rem;
+}
+
+.whole-box-558 {
   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDtEXWIeF_Jn0qzy2_UxfZC-k-TPlVBPl3OQ&s);
   background-size: fit-content;
   padding: 0.55rem;
@@ -10627,6 +10633,15 @@ body {
 .line-557c {
   background-color: orange;
   color:  #4b4b4b;
+  font-style: italic;
+  opacity: 0.77;
+}
+
+.line-558a,
+.line-558b,
+.line-558c {
+  background-color: mahogany;
+  color: pink;
   font-style: italic;
   opacity: 0.77;
 }
