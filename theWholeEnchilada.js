@@ -1702,7 +1702,7 @@ export const dailyWordsSmall = [
 'FABLE', 'FACET', 'FAINT', 'FAIRY', 'FAITH', 'FALSE', 'FANCY', 'FANNY', 'FARCE', 'FATAL',
 'FATTY', 'FAULT', 'FAUNA', 'FAVOR', 'FEAST', 'FECAL', 'FELLA', 'FELON', 'FEMME',
 'FEMUR', 'FERAL', 'FERRY', 'FETAL', 'FETCH', 'FETID', 'FETUS', 'FEVER', 'FEWER',
-'FIBER', 'FICUS', 'FIELD', 'FIEND', 'FIERY', 'FIFTH', 'FIFTY', 'FIGHT', 'FILER', 'FILET',
+'FIBER', 'FICUS', 'FIELD', 'FIEND', 'FIERY', 'FIFTH', 'FIFTY', 'FILER', 'FILET',
 'FILLY', 'FILMY', 'FINAL', 'FINCH', 'FINER', 'FISHY', 'FIXER', 
 'FJORD', 'FLACK', 'FLAIL', 'FLAIR', 'FLAKE', 'FLAKY', 'FLAME', 'FLANK', 'FLARE', 'FLASH',
 'FLASK', 'FLECK', 'FLEET', 'FLESH', 'FLICK', 'FLIER', 'FLING', 'FLINT', 'FLIRT', 'FLOAT',
@@ -2259,7 +2259,7 @@ export const dailyWordsLarge = [
     'FEZZY', 'FIARS', 'FIATS', 'FIBER', 'FIBRE', 'FIBRO', 'FICES', 'FICHE', 'FICHU', 'FICIN',
     'FICOS', 'FICUS', 'FIDES', 'FIDGE', 'FIDOS', 'FIEFS', 'FIELD', 'FIEND', 'FIENT', 'FIERE',
     'FIERS', 'FIERY', 'FIEST', 'FIFED', 'FIFER', 'FIFES', 'FIFIS', 'FIFTH', 'FIFTY', 'FIGGY',
-    'FIGHT', 'FIGOS', 'FIKED', 'FIKES', 'FILAR', 'FILCH', 'FILED', 'FILER', 'FILES', 'FILET',
+    'FIGOS', 'FIKED', 'FIKES', 'FILAR', 'FILCH', 'FILED', 'FILER', 'FILES', 'FILET',
     'FILII', 'FILKS', 'FILLE', 'FILLO', 'FILLS', 'FILLY', 'FILMI', 'FILMS', 'FILMY', 'FILOS',
     'FILUM', 'FINAL', 'FINCA', 'FINCH', 'FINDS', 'FINED', 'FINER', 'FINES', 'FINIS',
     'FINKS', 'FINNY', 'FINOS', 'FIORD', 'FIQHS', 'FIQUE', 'FIRED', 'FIRER', 'FIRES', 'FIRIE',
@@ -26659,6 +26659,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "FIGHT", 
+        gameDate: "12/4/26",
+        myScore: 4,
+        wordNumber: 1994,
+        guess_1: "CLEAT",
+        guess_2: "SHIRT",
+        guess_3: "SWIFT",
+        guess_4: "FIGHT",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26678,7 +26689,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 3, 2026: Trump sux dykk000000000! RADAR")
+console.log("December 4, 2026: Trump sux dykk000000000! FIGHT")
 
 console.log(wordleWords)
 
