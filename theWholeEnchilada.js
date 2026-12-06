@@ -1676,7 +1676,7 @@ export const dailyWordsSmall = [
 'COUNT', 'COUPE', 'COURT', 'COVEN', 'COVER', 'COVET', 'COVEY', 'COWER', 'COYLY', 'CRACK',
 'CRAFT', 'CRAMP', 'CRANE', 'CRANK', 'CRASS', 'CRATE', 'CRAVE', 'CRAWL', 'CRAZE',
 'CRAZY', 'CREAK', 'CREAM', 'CREDO', 'CREEK', 'CREEP', 'CREME', 'CREPE', 'CREPT',
-'CRESS', 'CREST', 'CRICK', 'CRIED', 'CRIER', 'CRIME', 'CRIMP', 'CRISP', 'CROAK', 
+'CREST', 'CRICK', 'CRIED', 'CRIER', 'CRIME', 'CRIMP', 'CRISP', 'CROAK', 
 'CRONE', 'CRONY', 'CROOK', 'CROSS', 'CROUP', 'CROWD', 'CROWN', 'CRUEL', 'CRUMB',
 'CRUMP', 'CRUSH', 'CRUST', 'CRYPT', 'CUBIC', 'CUMIN', 'CURIO', 'CURLY', 'CURSE',
 'CURVE', 'CURVY', 'CUTIE', 'CYBER', 'CYNIC', 'DADDY', 'DAILY', 'DAIRY', 'DAISY',
@@ -2122,7 +2122,7 @@ export const dailyWordsLarge = [
     'CRAMS', 'CRANE', 'CRANK', 'CRANS', 'CRAPE', 'CRAPS', 'CRAPY', 'CRARE', 'CRASS',
     'CRATE', 'CRAVE', 'CRAWL', 'CRAWS', 'CRAYS', 'CRAZE', 'CRAZY', 'CREAK', 'CREAM', 'CREDO',
     'CREDS', 'CREEK', 'CREEL', 'CREEP', 'CREES', 'CREME', 'CREMS', 'CRENA', 'CREPE',
-    'CREPS', 'CREPT', 'CREPY', 'CRESS', 'CREST', 'CREWE', 'CREWS', 'CRIAS', 'CRIBS', 'CRICK',
+    'CREPS', 'CREPT', 'CREPY', 'CREST', 'CREWE', 'CREWS', 'CRIAS', 'CRIBS', 'CRICK',
     'CRIED', 'CRIER', 'CRIES', 'CRIME', 'CRIMP', 'CRIMS', 'CRINE', 'CRIOS', 'CRIPE', 'CRISE',
     'CRISP', 'CRITH', 'CRITS', 'CROAK', 'CROCI', 'CROCS', 'CROFT', 'CROGS', 'CROMB',
     'CROME', 'CRONE', 'CRONK', 'CRONS', 'CRONY', 'CROOK', 'CROOL', 'CROON', 'CROPS', 'CRORE',
@@ -26670,6 +26670,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "CRESS", 
+        gameDate: "12/5/26",
+        myScore: 3,
+        wordNumber: 1993,
+        guess_1: "CLEAT",
+        guess_2: "SHIRT",
+        guess_3: "SWIFT",
+        guess_4: "FIGHT",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26689,7 +26700,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 4, 2026: Trump sux dykk000000000! FIGHT")
+console.log("December 5, 2026: Trump sux dykk000000000! CRESS")
 
 console.log(wordleWords)
 
