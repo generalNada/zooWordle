@@ -63,8 +63,8 @@ my_list = {
     'COVER',
     'COVET', 'COWER', 'COYLY', 'CRAFT', 'CRAMP', 'CRANE', 'CRANK', 'CRASH', 'CRASS', 'CRATE', 
     'CRAVE',
-    'CRAWL', 'CRAZE', 'CRAZY', 'CREAK', 'CREAM', 'CREDO', 'CREED', 'CREPE', 'CREPT', 'CREST', 
-    'CRIME',
+    'CRAWL', 'CRAZE', 'CRAZY', 'CREAK', 'CREAM', 'CREDO', 'CREED', 'CREPE', 'CREPT', 'CRESS',
+    'CREST', 'CRIME',
     'CRIMP', 'CRISP', 'CROAK', 'CROCK', 'CRONE', 'CROOK', 'CROSS', 'CROWD', 'CROWN', 'CRUDE', 
     'CRUMB', 'CRUSH',
     'CRUST', 'CRYPT', 'CUBIC', 'CUBIT', 'CUMIN', 'CURIO', 'CURLY', 'CURRY', 'CURVE', 'CURSE', 
@@ -302,7 +302,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'FIGHT'
+word_to_find = 'CRESS'
 
 
 if word_to_find in my_list:
