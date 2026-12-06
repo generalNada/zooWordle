@@ -11,7 +11,7 @@ unused_list = [
     "CAPUT", "CASTE", "CAVIL", "CHAFF", "CHESS", "CHICK", "CHINA", "CHOMP",
     "CLAIM", "CLANK", "CLEAT", "CLUED",
     "COBRA", "COLOR", "COMIC", "COUGH", "COUPE", "COVEY", "CRACK",
-    "CREEK", "CREEP", "CREME", "CRESS", "CRICK", "CRIED", "CRIER", 
+    "CREEK", "CREEP", "CREME", "CRICK", "CRIED", "CRIER", 
     "CRONY", "CROUP", "CRUEL", "CRUMP", "CURVY", "CUTIE", "DAILY",
     "DAIRY", "DEBAR", "DEIGN", "DERBY", "DILLY", 
     "DIODE", "DIRGE", "DIRTY", "DITCH", "DIVAN", "DOWNY", 
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'FIGHT'
+word = 'CRESS'
 
 
 if word in unused_list:
