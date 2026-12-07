@@ -198,7 +198,8 @@ my_list = {
     'QUAIL', 'QUAKE', 'QUALM', 'QUACK', 'QUARK', 'QUART',
     'QUASH', 'QUEEN', 'QUEER', 'QUELL', 'QUERY', 'QUEST', 'QUEUE', 'QUICK', 'QUIET', 'QUILL', 
     'QUILT', 'QUIRK',
-    'QUITE', 'QUOTA', 'QUOTE', 'RABID', 'RACER', 'RADAR', 'RADIO', 'RAINY', 'RAISE', 'RAMEN', 
+    'QUITE', 'QUOTA', 'QUOTE', 'RABID', 'RACER', 'RADAR', 'RADIO', 'RAINY', 'RAISE', 'RALLY',
+    'RAMEN', 
     'RANCH',
     'RANDY', 'RANGE', 'RAPID', 'RATIO', 'RATTY', 'RAYON', 'REACH', 'REACT', 'READY', 'REALM', 
     'REBEL',
@@ -302,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'CRESS'
+word_to_find = 'RALLY'
 
 
 if word_to_find in my_list:
