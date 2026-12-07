@@ -10661,8 +10661,17 @@ body {
 .line-559a,
 .line-559b,
 .line-559c {
-  background-color: rgb(12, 212, 171);
-  color: rgb(206, 32, 41);
+  background-color: dodgerblue;
+  color: chartreuse;
+  font-style: italic;
+  opacity: 0.77;
+}
+
+.line-560a,
+.line-560b,
+.line-560c {
+  background-color: dodgerblue;
+  color: chartreuse;
   font-style: italic;
   opacity: 0.77;
 }
