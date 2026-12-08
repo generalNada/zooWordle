@@ -74,8 +74,8 @@ my_list = {
     'DEBUT', 'DECAL', 'DECAY', 'DECOR', 'DECOY', 'DECRY', 'DEFER', 'DEITY', 'DELAY', 'DELTA',
     'DELVE', 'DEMON', 'DEMUR', 'DENIM', 'DENSE', 'DEPOT', 'DEPTH', 'DETER', 'DETOX', 'DEUCE', 
     'DEVIL', 'DIARY', 'DICEY',
-    'DIGIT', 'DIMLY', 'DINER', 'DINGO', 'DINGY', 'DIRGE', 'DISCO', 'DITTO', 'DITTY', 'DIVER', 
-    'DIVOT', 'DIZZY', 'DODGE',
+    'DIGIT', 'DIMLY', 'DINER', 'DINGO', 'DINGY', 'DIODE', 'DIRGE', 'DISCO', 'DITTO', 'DITTY', 
+    'DIVER', 'DIVOT', 'DIZZY', 'DODGE',
     'DODGY', 'DOGMA', 'DOING', 'DOLLY', 'DONOR', 'DONUT', 'DOPEY', 'DORKY', 'DOUBT', 'DOUGH', 
     'DOWDY', 'DOWEL',
     'DOWRY', 'DOZEN', 'DRAFT', 'DRAIN', 'DRAKE', 'DRAMA', 'DRAPE', 'DRAWL', 'DRAWN', 'DREAD', 
@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'RALLY'
+word_to_find = 'DIODE'
 
 
 if word_to_find in my_list:
