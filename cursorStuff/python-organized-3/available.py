@@ -14,7 +14,7 @@ unused_list = [
     "CREEK", "CREEP", "CREME", "CRICK", "CRIED", "CRIER", 
     "CRONY", "CROUP", "CRUEL", "CRUMP", "CURVY", "CUTIE", "DAILY",
     "DAIRY", "DEBAR", "DEIGN", "DERBY", "DILLY", 
-    "DIODE", "DIRGE", "DIRTY", "DITCH", "DIVAN", "DOWNY", 
+    "DIRGE", "DIRTY", "DITCH", "DIVAN", "DOWNY", 
     "DRANK", "DRIED", "DRIER", "DRIFT", "DROIT", "DROSS", "DROWN", "DRUID",
     "DULLY", "DUMPY", "DYING", "EATER", "ECLAT",
     "EDICT", "EKING", "ELECT", "ELIDE", "ENEMY", 
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'RALLY'
+word = 'DIODE'
 
 
 if word in unused_list:
