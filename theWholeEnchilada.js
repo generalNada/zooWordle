@@ -26698,7 +26698,7 @@ export const wordleWords = [
         wordNumber: 1997,
         guess_1: "LEANT",
         guess_2: "SHIED",
-        guess_3: "RALLY",
+        guess_3: "DIODE",
         guess_4: null,
         guess_5: null,
         guess_6: null,
