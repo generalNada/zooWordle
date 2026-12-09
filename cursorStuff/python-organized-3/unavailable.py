@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'DIODE'
+word_to_find = 'SMOKY'
 
 
 if word_to_find in my_list:
