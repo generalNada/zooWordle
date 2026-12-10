@@ -39,7 +39,7 @@ unused_list = [
     "PARSE", "PASTE", "PASTY", "PAYEE", "PAYER", "PENCE", "PESTO", "PIGGY",
     "PIVOT", "PLACE", "PLIED", "PLIER", "PLUSH", "POESY", "POOCH", 
     "PRIED", "PUBIC", "PUDGY", "PULSE",
-    "PUNCH", "PUREE", "PURER", "PUSHY", "PYGMY", "QUASI",
+    "PUNCH", "PUREE", "PURER", "PUSHY", "PYGMY", "QUASI", 'QUIET',
     "QUOTH", "RABBI", "RADII", "RAJAH", "RALPH", 
     "RARER", "RASPY", "RAVEN", "RAZOR", "REARM", "REBAR", "RECUT", "REEDY", "REFIT", 
     "REIGN", "RENAL", "RIFLE", "RIGOR", "RIPEN", "RISKY",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'SMOKY'
+word = 'QUIET'
 
 
 if word in unused_list:
