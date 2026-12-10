@@ -1787,7 +1787,7 @@ export const dailyWordsSmall = [
 'PUDGY', 'PULPY', 'PULSE', 'PUNCH', 'PUPIL', 'PUREE', 'PURER', 'PURGE',
 'PUSHY', 'PYGMY', 'PYLON', 'QUAIL', 'QUAKE', 'QUALM', 'QUARK', 
 'QUART',
-'QUASH', 'QUASI', 'QUEEN', 'QUERY', 'QUEST', 'QUEUE', 'QUICK', 'QUIET',
+'QUASH', 'QUASI', 'QUEEN', 'QUERY', 'QUEST', 'QUEUE', 'QUICK',
 'QUILL', 'QUILT', 'QUIRK', 'QUITE', 'QUOTA', 'QUOTE', 'QUOTH', 'RABBI', 'RABID', 'RACER',
 'RADII', 'RADIO', 'RAINY', 'RAISE', 'RAJAH', 'RALPH', 'RAMEN', 'RANCH',
 'RANGE', 'RAPID', 'RARER', 'RASPY', 'RATIO', 'RATTY', 'RAVEN', 'RAYON', 'RAZOR',
@@ -2767,7 +2767,7 @@ export const dailyWordsLarge = [
     'QUAFF', 'QUAGS', 'QUAIL', 'QUAIR', 'QUAIS', 'QUAKE', 'QUAKY', 'QUALE', 'QUALM', 'QUANT',
     'QUARE', 'QUART', 'QUASH', 'QUASI', 'QUASS', 'QUATE', 'QUATS', 'QUAYD', 'QUAYS',
     'QUBIT', 'QUEAN', 'QUEEN', 'QUEME', 'QUENA', 'QUERN', 'QUERY', 'QUEST',
-    'QUEUE', 'QUEYN', 'QUEYS', 'QUICH', 'QUICK', 'QUIDS', 'QUIET', 'QUIFF', 'QUILL', 'QUILT',
+    'QUEUE', 'QUEYN', 'QUEYS', 'QUICH', 'QUICK', 'QUIDS', 'QUIFF', 'QUILL', 'QUILT',
     'QUIMS', 'QUINA', 'QUINE', 'QUINO', 'QUINS', 'QUINT', 'QUIPO', 'QUIPS', 'QUIPU', 'QUIRE',
     'QUIRK', 'QUIRT', 'QUIST', 'QUITE', 'QUITS', 'QUOAD', 'QUODS', 'QUOIF', 'QUOIN', 'QUOIT',
     'QUOLL', 'QUONK', 'QUOPS', 'QUOTA', 'QUOTE', 'QUOTH', 'QURSH', 'QUYTE', 'RABAT', 'RABBI',
@@ -26714,6 +26714,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "QUIET", 
+        gameDate: "12/9/26",
+        myScore: 3,
+        wordNumber: 1999,
+        guess_1: "LEANT",
+        guess_2: "CROUP",
+        guess_3: "SMOKY",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26733,7 +26744,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 8, 2026: Trump sux dykk000000000! SMOKY")
+console.log("December 9, 2026: Trump sux dykk000000000! QUIET")
 
 console.log(wordleWords)
 
