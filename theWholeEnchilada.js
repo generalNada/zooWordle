@@ -26718,7 +26718,7 @@ export const wordleWords = [
         gameDate: "12/9/26",
         myScore: 3,
         wordNumber: 1999,
-        guess_1: "LEANT",
+        guess_1: "CLEAT",
         guess_2: "UNSET",
         guess_3: "QUIET",
         guess_4: null,
