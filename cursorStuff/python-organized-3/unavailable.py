@@ -196,7 +196,7 @@ my_list = {
     'PRUDE', 'PRUNE', 'PSALM', 'PSHAW', 'PSYCH', 'PUFFY', 'PULPY', 'PUPIL', 'PUPPY', 'PURGE', 
     'PURSE', 'PUTTY', 
     'QUAIL', 'QUAKE', 'QUALM', 'QUACK', 'QUARK', 'QUART',
-    'QUASH', 'QUEEN', 'QUEER', 'QUELL', 'QUERY', 'QUEST', 'QUEUE', 'QUICK', 'QUIET', 'QUILL', 
+    'QUASH', 'QUEEN', 'QUEER', 'QUELL', 'QUERY', 'QUEST', 'QUEUE', 'QUICK', 'QUILL', 
     'QUILT', 'QUIRK',
     'QUITE', 'QUOTA', 'QUOTE', 'RABID', 'RACER', 'RADAR', 'RADIO', 'RAINY', 'RAISE', 'RALLY',
     'RAMEN', 
@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'SMOKY'
+word_to_find = 'QUIET'
 
 
 if word_to_find in my_list:
