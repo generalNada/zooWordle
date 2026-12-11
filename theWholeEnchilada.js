@@ -1800,7 +1800,7 @@ export const dailyWordsSmall = [
 'ROGER', 'ROGUE', 'ROOMY', 'ROTOR', 'ROUGE', 'ROUGH', 'ROUND', 'ROUSE', 'ROUST', 'ROUTE',
 'ROVER', 'ROWDY', 'ROWER', 'ROYAL', 'RUDDY', 'RUDER', 'RUGBY', 'RUMBA', 'RUMOR',
 'RUPEE', 'RUSTY', 'SADLY', 'SAFER', 'SAINT', 'SALAD', 'SALLY', 'SALON', 'SALSA',
-'SALTY', 'SALVE', 'SALVO', 'SANER', 'SAPPY', 'SASSY', 'SATYR', 'SAUCE',
+'SALTY', 'SALVE', 'SALVO', 'SANER', 'SASSY', 'SATYR', 'SAUCE',
 'SAUCY', 'SAUNA', 'SAUTE', 'SAVOR', 'SAVOY', 'SAVVY', 'SCALD', 'SCALE', 'SCALP', 'SCALY',
 'SCAMP', 'SCANT', 'SCARE', 'SCARF', 'SCARY', 'SCENT', 'SCION', 'SCOFF', 'SCOLD',
 'SCONE', 'SCOPE', 'SCORE', 'SCORN', 'SCOUR', 'SCOUT', 'SCOWL', 'SCRAM', 'SCRAP',
@@ -2844,7 +2844,7 @@ export const dailyWordsLarge = [
     'SALTO', 'SALTS', 'SALTY', 'SALUE', 'SALUT', 'SALVE', 'SALVO', 'SAMAN', 'SAMAS', 'SAMBA',
     'SAMBO', 'SAMEK', 'SAMEL', 'SAMEN', 'SAMES', 'SAMEY', 'SAMFU', 'SAMMY', 'SAMPI', 'SAMPS',
     'SANDS', 'SANED', 'SANER', 'SANES', 'SANGA', 'SANGH', 'SANGO', 'SANGS', 'SANKO',
-    'SANSA', 'SANTO', 'SANTS', 'SAOLA', 'SAPAN', 'SAPID', 'SAPOR', 'SAPPY', 'SARAN', 'SARDS',
+    'SANSA', 'SANTO', 'SANTS', 'SAOLA', 'SAPAN', 'SAPID', 'SAPOR', 'SARAN', 'SARDS',
     'SARED', 'SAREE', 'SARGE', 'SARGO', 'SARIN', 'SARIS', 'SARKS', 'SARKY', 'SAROD', 'SAROS',
     'SARUS', 'SASER', 'SASIN', 'SASSE', 'SASSY', 'SATAI', 'SATAY', 'SATED', 'SATEM', 'SATES',
     'SATIS', 'SATYR', 'SAUBA', 'SAUCE', 'SAUCH', 'SAUCY', 'SAUGH', 'SAULS', 'SAULT',
@@ -26725,6 +26725,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "SAPPY", 
+        gameDate: "12/10/26",
+        myScore: 3,
+        wordNumber: 2000,
+        guess_1: "CLEAT",
+        guess_2: "UNSET",
+        guess_3: "QUIET",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26744,7 +26755,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 9, 2026: Trump sux dykk000000000! QUIET")
+console.log("December 10, 2026: Trump sux dykk000000000! SAPPY")
 
 console.log(wordleWords)
 
