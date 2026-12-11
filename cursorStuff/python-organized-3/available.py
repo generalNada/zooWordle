@@ -44,7 +44,7 @@ unused_list = [
     "RARER", "RASPY", "RAVEN", "RAZOR", "REARM", "REBAR", "RECUT", "REEDY", "REFIT", 
     "REIGN", "RENAL", "RIFLE", "RIGOR", "RIPEN", "RISKY",
     "ROGER", "ROTOR", "RUMOR", "SADLY", "SAFER", "SALON",
-    "SALVE", "SALVO", "SANER", "SAPPY", "SATYR", "SAVOY", "SCALP", "SCALY",
+    "SALVE", "SALVO", "SANER", "SATYR", "SAVOY", "SCALP", "SCALY",
     "SCAMP", "SCARY", "SCION", "SCREE", "SCREW", "SCROD", "SEIZE", "SEMEN", 
     "SETUP", "SEWER", "SHALE", "SHALT", "SHARK", "SHEEN", 
     "SHEER", "SHEIK", "SHIED", "SHINY", "SHIRT", "SHOCK", "SHOOK", "SHOOT",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'QUIET'
+word = 'SAPPY'
 
 
 if word in unused_list:
