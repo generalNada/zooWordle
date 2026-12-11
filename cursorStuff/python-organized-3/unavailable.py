@@ -213,7 +213,7 @@ my_list = {
     'ROUGH',
     'ROUND', 'ROUSE', 'ROUTE', 'ROVER', 'ROWDY', 'ROWER', 'ROYAL', 'RUDDY', 'RUDER', 'RUGBY',
     'RULER', 'RUMBA', 'RUNNY', 'RUPEE', 'RURAL', 'RUSTY', 'SAINT', 'SALAD', 'SALLY', 'SALSA', 
-    'SALTY', 'SANDY', 'SANDY', 'SASSY', 'SATIN', 'SAUCE',
+    'SALTY', 'SANDY', 'SANDY', 'SAPPY', 'SASSY', 'SATIN', 'SAUCE',
     'SAUCY', 'SAUNA', 'SAUTE', 'SAVOR', 'SAVVY', 'SCALD', 'SCALE', 'SCANT', 'SCARE', 'SCARF',
     'SCENE', 'SCENT', 'SCOFF', 'SCOLD', 'SCONE', 'SCOOP', 'SCOOT', 'SCOPE', 'SCORE', 'SCORN', 
     'SCOUR', 'SCOUT',
@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY'
 }
 
-word_to_find = 'QUIET'
+word_to_find = 'SAPPY'
 
 
 if word_to_find in my_list:
