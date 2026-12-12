@@ -1621,7 +1621,7 @@ export const combinedWords = [
     'WOOLY', 'WOOZY', 'WORDY', 'WORLD', 'WORRY', 'WORSE', 'WORST', 'WORTH', 'WOULD', 'WOUND',
     'WOVEN', 'WRACK', 'WRATH', 'WREAK', 'WRECK', 'WREST', 'WRING', 'WRIST', 'WRITE', 'WRONG',
     'WROTE', 'WRUNG', 'WRYLY', 'YACHT', 'YAHOO', 'YEARN', 'YEAST', 'YIELD', 'YODEL', 'YOUNG', 
-    'YOUTH', 'ZEBRA', 'ZESTY', 'ZONAL'
+    'YOUTH', 'ZEBRA', 'ZESTY', 'ZILCH', 'ZONAL'
 ];
 
 
@@ -3182,7 +3182,7 @@ export const dailyWordsLarge = [
     'ZANZA', 'ZANZE', 'ZAPPY', 'ZARFS', 'ZARIS', 'ZATIS', 'ZAXES', 'ZAYIN', 'ZAZEN', 'ZEALS',
     'ZEBEC', 'ZEBRA', 'ZEBUB', 'ZEBUS', 'ZEDAS', 'ZEINS', 'ZENDO', 'ZERDA', 'ZERKS', 'ZEROS',
     'ZESTS', 'ZESTY', 'ZETAS', 'ZEXES', 'ZEZES', 'ZHOMO', 'ZIBET', 'ZIFFS', 'ZIGAN', 'ZILAS',
-    'ZILCH', 'ZILLA', 'ZILLS', 'ZIMBI', 'ZIMBS', 'ZINCO', 'ZINCS', 'ZINCY', 'ZINEB', 'ZINES',
+    'ZILLA', 'ZILLS', 'ZIMBI', 'ZIMBS', 'ZINCO', 'ZINCS', 'ZINCY', 'ZINEB', 'ZINES',
     'ZINGS', 'ZINGY', 'ZINKE', 'ZINKY', 'ZIPPO', 'ZIPPY', 'ZIRAM', 'ZITIS', 'ZIZEL', 'ZIZIT',
     'ZLOTE', 'ZLOTY', 'ZOAEA', 'ZOBOS', 'ZOBUS', 'ZOCCO', 'ZOEAE', 'ZOEAL', 'ZOEAS', 'ZOISM',
     'ZOIST', 'ZOMBI', 'ZONAE', 'ZONAL', 'ZONDA', 'ZONED', 'ZONER', 'ZONES', 'ZONKS', 'ZOOEA',
@@ -26736,6 +26736,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "ZILCH", 
+        gameDate: "12/11/26",
+        myScore: 4,
+        wordNumber: 2001,
+        guess_1: "LEANT",
+        guess_2: "SLIMY",
+        guess_3: "VIGIL",
+        guess_4: "ZILCH",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26755,7 +26766,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 10, 2026: Trump sux dykk000000000! SAPPY")
+console.log("December 11, 2026: Trump sux dykk000000000! ZILCH")
 
 console.log(wordleWords)
 
