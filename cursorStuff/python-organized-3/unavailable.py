@@ -300,10 +300,10 @@ my_list = {
     'WORST', 'WORTH', 'WOULD', 'WOUND', 'WOVEN', 'WRATH', 'WREAK', 'WRECK', 'WREST', 'WRIST', 
     'WRITE', 'WRONG', 
     'WROTE', 'WRUNG', 'YACHT', 'YAHOO', 'YEARN', 'YEAST', 'YODEL', 'YIELD', 'YOUNG', 'YOUTH', 
-    'ZEBRA', 'ZESTY'
+    'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'SAPPY'
+word_to_find = 'ZILCH'
 
 
 if word_to_find in my_list:
