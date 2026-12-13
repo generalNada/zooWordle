@@ -1323,7 +1323,8 @@ export const combinedWords = [
     'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABLED', 'ABODE', 'ABORT',
     'ABOUT', 'ABOVE', 'ABUSE', 'ABYSS', 'ACORN', 'ACRID', 'ACTOR', 'ACUTE', 'ADAGE', 'ADAPT',
     'ADEPT', 'ADMIN', 'ADMIT', 'ADOBE', 'ADOPT', 'ADORE', 'ADORN', 'ADULT', 'AFFIX', 'AFIRE',
-    'AFOOT', 'AFOUL', 'AFTER', 'AGAIN', 'AGAPE', 'AGATE', 'AGENT', 'AGILE', 'AGING', 'AGLOW',
+    'AFOOT', 'AFOUL', 'AFTER', 'AGAIN', 'AGAPE', 'AGATE', 'AGAVE', 'AGENT', 'AGILE', 'AGING', 
+    'AGLOW',
     'AGONY', 'AGREE', 'AHEAD', 'AIDER', 'AISLE', 'ALARM', 'ALBUM', 'ALERT', 'ALGAE', 'ALIBI',
     'ALIEN', 'ALIGN', 'ALIKE', 'ALIVE', 'ALLAY', 'ALLEY', 'ALLOT', 'ALLOW', 'ALLOY', 'ALOFT',
     'ALOHA', 'ALONE', 'ALONG', 'ALOOF', 'ALOUD', 'ALPHA', 'ALTAR', 'ALTER', 'AMASS', 'AMAZE', 
@@ -26747,6 +26748,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "AGAVE", 
+        gameDate: "12/12/26",
+        myScore: 4,
+        wordNumber: 2002,
+        guess_1: "LEANT",
+        guess_2: "GRAZE",
+        guess_3: "USAGE",
+        guess_4: "AGAVE",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26766,7 +26778,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 11, 2026: Trump sux dykk000000000! ZILCH")
+console.log("December 12, 2026: Trump sux dykk000000000! AGAVE")
 
 console.log(wordleWords)
 
