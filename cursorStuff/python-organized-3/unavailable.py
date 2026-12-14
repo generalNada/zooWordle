@@ -204,7 +204,7 @@ my_list = {
     'RANDY', 'RANGE', 'RAPID', 'RATIO', 'RATTY', 'RAYON', 'REACH', 'REACT', 'READY', 'REALM', 
     'REBEL',
     'REBUS', 'REBUT', 'RECAP', 'RECUR', 'REFER', 'REGAL', 'REHAB', 'RELAX', 'RELAY', 'RELIC', 
-    'REMIT', 'REMIX',
+    'REMAP', 'REMIT', 'REMIX',
     'RENEW', 'REPAY', 'REPEL', 'REPLY', 'RERUN', 'RESET', 'RESIN', 'RETCH', 'RETRO', 'RETRY', 
     'REVEL', 'REVUE',
     'RHINO', 'RHYME', 'RIDER', 'RIDGE', 'RIGHT', 'RIGID', 'RIPER', 'RINSE', 'RISEN', 'RISER', 
@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'AGAVE'
+word_to_find = 'REMAP'
 
 
 if word_to_find in my_list:
