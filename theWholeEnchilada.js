@@ -1864,7 +1864,7 @@ export const dailyWordsSmall = [
 'USAGE', 'USHER', 'USING', 'USUAL', 'USURP', 'UTILE', 'UTTER', 'UVULA', 'VAGUE', 'VALET',
 'VALID', 'VALOR', 'VALUE', 'VAPID', 'VAPOR', 'VAULT', 'VAUNT', 'VENAL', 'VENOM',
 'VENUE', 'VERGE', 'VERSE', 'VERSO', 'VERVE', 'VICAR', 'VIDEO', 'VIGIL', 'VIGOR', 'VILLA',
-'VINYL', 'VIOLA', 'VIRAL', 'VIRUS', 'VISOR', 'VISTA', 'VITAL', 'VITRO', 
+'VINYL', 'VIOLA', 'VIRAL', 'VIRUS', 'VISOR', 'VITAL', 'VITRO', 
 'VIVID', 'VIXEN', 'VODKA', 'VOICE', 'VOILA', 'VOMIT', 'VOTER', 'VOUCH', 'VOWEL',
 'VYING', 'WACKY', 'WAFER', 'WAGON', 'WAIST', 'WAIVE', 'WALTZ', 'WARTY', 'WASTE',
 'WATCH', 'WATER', 'WAXEN', 'WEARY', 'WEDGE', 'WEEDY', 'WEEPY', 'WEIRD',
@@ -3109,7 +3109,7 @@ export const dailyWordsLarge = [
     'VIMEN', 'VINAL', 'VINAS', 'VINCA', 'VINED', 'VINER', 'VINES', 'VINEW', 'VINIC', 'VINOS',
     'VINTS', 'VINYL', 'VIOLA', 'VIOLD', 'VIOLS', 'VIRAL', 'VIRED', 'VIREO', 'VIRES',
     'VIRGA', 'VIRGE', 'VIRID', 'VIRLS', 'VIRTU', 'VIRUS', 'VISAS', 'VISED', 'VISES', 'VISIE',
-    'VISNE', 'VISON', 'VISOR', 'VISTA', 'VISTO', 'VITAE', 'VITAL', 'VITAS', 'VITEX',
+    'VISNE', 'VISON', 'VISOR', 'VISTO', 'VITAE', 'VITAL', 'VITAS', 'VITEX',
     'VITRO', 'VITTA', 'VIVAS', 'VIVAT', 'VIVDA', 'VIVER', 'VIVES', 'VIVID', 'VIXEN', 'VIZIR',
     'VIZOR', 'VLEIS', 'VLIES', 'VLOGS',
     'VOARS', 'VOCAB', 'VOCES', 'VODDY', 'VODKA', 'VODOU', 'VODUN', 'VOEMA', 'VOGIE',
@@ -26759,15 +26759,15 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
-      { word: "REMAP", 
-        gameDate: "12/13/26",
-        myScore: 5,
-        wordNumber: 2003,
-        guess_1: "SCARY",
-        guess_2: "TREAD",
-        guess_3: "RENAL",
-        guess_4: "REHAB",
-        guess_5: "REMAP",
+      { word: "VISTA",  
+        gameDate: "12/14/26",
+        myScore: 3,
+        wordNumber: 2004,
+        guess_1: "SCALY",
+        guess_2: "PASTE",
+        guess_3: "VISTA",
+        guess_4: null,
+        guess_5: null,
         guess_6: null,
       },
 
@@ -26789,7 +26789,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 13, 2026: Trump sux dykk000000000! REMAP")
+console.log("December 14, 2026: Trump sux dykk000000000! VISTA")
 
 console.log(wordleWords)
 

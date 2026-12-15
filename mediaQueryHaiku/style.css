@@ -3544,12 +3544,24 @@ body {
 }
 
 .whole-box-565 {
-  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEW1qXT_2RJH4SmS8mfB53W0Xsf1lpsHTtA&s=10);
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyNnuIdGHPtTWp8DVKNubEkl55bBY2fCdAQNjEwVwj6A&s=10);
   background-size: fit-content;
   padding: 0.55rem;
 }
 
 .whole-box-566 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQs4aaCD6ANY3Xz4VuVpKdO1KAbLEPLa5zK87dfiWCUw&s=10);
+  background-size: fit-content;
+  padding: 0.55rem;
+}
+
+.whole-box-567 {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtEW1qXT_2RJH4SmS8mfB53W0Xsf1lpsHTtA&s=10);
+  background-size: fit-content;
+  padding: 0.55rem;
+}
+
+.whole-box-568 {
   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDtEXWIeF_Jn0qzy2_UxfZC-k-TPlVBPl3OQ&s);
   background-size: fit-content;
   padding: 0.55rem;
@@ -10742,8 +10754,8 @@ body {
 .line-564a,
 .line-564b,
 .line-564c {
-  background-color: rgb(22, 212, 111);
-  color: rgb(100, 21, 220);
+  background-color: #151a1e;
+  color: #b3b8bf;
   font-style: italic;
   opacity: 0.77;
 }
@@ -10762,6 +10774,24 @@ body {
 .line-566c {
   background-color: rgb(22, 212, 111);
   color: rgb(100, 21, 220);
+  font-style: italic;
+  opacity: 0.77;
+}
+
+.line-567a,
+.line-567b,
+.line-567c {
+  background-color: rgb(47, 79, 79);
+  color: moccasin;
+  font-style: italic;
+  opacity: 0.77;
+}
+
+.line-568a,
+.line-568b,
+.line-568c {
+  background-color: rgb(18, 11, 95);
+  color: rgb(93, 164, 15);
   font-style: italic;
   opacity: 0.77;
 }

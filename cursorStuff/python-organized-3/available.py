@@ -61,13 +61,13 @@ unused_list = [
     "TORUS", "TRAMP", "TREAD", "TRIED", "TRUER", "TRUMP", "TUBAL",
     "TULLE", "TUMOR", "TWIXT", "TYING", "UNSET", "UNWED",
     "URINE", "UTILE", "VALOR", "VAPOR", "VAUNT", "VERSE", "VERSO", "VICAR", "VIGIL",
-    "VIRUS", "VISTA", "VOMIT", "WAIVE", "WARTY",
+    "VIRUS", "VOMIT", "WAIVE", "WARTY",
     "WELCH", "WELSH", "WIDOW", "WIGHT", "WILLY", 
     "WINCH", "WOODY", "WOOLY", "WRACK",
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'REMAP'
+word = 'VISTA'
 
 
 if word in unused_list:
