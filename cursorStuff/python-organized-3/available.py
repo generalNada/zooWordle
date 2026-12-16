@@ -1,5 +1,5 @@
 unused_list = [
-    "ABLED", "ABODE", "ABORT", "ABUSE", "AFIRE", "AFOUL", "AIDER", "ALGAE",
+    "ABLED", "ABODE", "ABORT", "ABUSE", "AFOUL", "AIDER", "ALGAE",
     "ALLAY", "ANIME",
     "ANNUL", "APING", "APNEA", "ARENA", "ARMOR", "ARRAY", "ARSON", "ASTIR", "AUGUR",
     "AUNTY", "AXIAL", "AXION", "BAGGY", "BASAL", "BEECH",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'VISTA'
+word = 'AFIRE'
 
 
 if word in unused_list:
