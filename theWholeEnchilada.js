@@ -1629,7 +1629,7 @@ export const combinedWords = [
 export const dailyWordsSmall = [
 'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABLED', 'ABODE', 'ABORT',
 'ABOUT', 'ABOVE', 'ABUSE', 'ABYSS', 'ACORN', 'ACRID', 'ACTOR', 'ADAGE', 'ADAPT',
-'ADEPT', 'ADMIN', 'ADMIT', 'ADOBE', 'ADOPT', 'ADORE', 'ADULT', 'AFFIX', 'AFIRE',
+'ADEPT', 'ADMIN', 'ADMIT', 'ADOBE', 'ADOPT', 'ADORE', 'ADULT', 'AFFIX', 
 'AFOUL', 'AFTER', 'AGAIN', 'AGAPE', 'AGATE', 'AGENT', 'AGILE', 'AGING', 'AGLOW',
 'AGONY', 'AHEAD', 'AIDER', 'AISLE', 'ALARM', 'ALBUM', 'ALERT', 'ALGAE', 
 'ALIEN', 'ALIKE', 'ALIVE', 'ALLAY', 'ALLOT', 'ALLOW', 'ALOFT',
@@ -1894,7 +1894,7 @@ export const dailyWordsLarge = [
     'ADOBE',
     'ADOBI', 'ADOBO', 'ADOPT', 'ADORE', 'ADOWN', 'ADOZE', 'ADRAD', 'ADRED', 'ADSUM',
     'ADUKI', 'ADULT', 'ADUNC', 'ADUST', 'ADVEW', 'ADYTA', 'ADZED', 'ADZES', 'AECIA', 'AEGIS',
-    'AEONS', 'AERIE', 'AEROS', 'AESIR', 'AFALD', 'AFARA', 'AFARS', 'AFEAR', 'AFFIX', 'AFIRE',
+    'AEONS', 'AERIE', 'AEROS', 'AESIR', 'AFALD', 'AFARA', 'AFARS', 'AFEAR', 'AFFIX', 
     'AFORE', 'AFRIT', 'AFROS', 'AFTER', 'AGAIN', 'AGAMA', 'AGAMI', 'AGAPE', 'AGARS', 'AGAST', 
     'AGATE', 'AGAVE',
     'AGAZE', 'AGENE', 'AGENT', 'AGERS', 'AGGER', 'AGGIE', 'AGGRO', 'AGGRY', 'AGHAS', 'AGILA',
@@ -26781,6 +26781,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "AFIRE",  
+        gameDate: "12/15/26",
+        myScore: 5,
+        wordNumber: 2005,
+        guess_1: "SCALY",
+        guess_2: "TREAD",
+        guess_3: "RAVEN",
+        guess_4: "AERIE",
+        guess_5: "AFIRE",
+        guess_6: null,
+      },
 
 
  
@@ -26800,7 +26811,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 14, 2026: Trump sux dykk000000000! VISTA")
+console.log("December 15, 2026: Trump sux dykk000000000! AFIRE")
 
 console.log(wordleWords)
 
