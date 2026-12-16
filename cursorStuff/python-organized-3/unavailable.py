@@ -2,8 +2,8 @@ my_list = {
     'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABOUT', 'ABOVE', 'ABYSS',
     'ACORN', 'ACRID', 'ACTOR', 'ACUTE', 'ACUTE', 'ADAGE', 'ADAPT', 'ADEPT', 'ADMIN', 'ADMIT', 
     'ADOBE',
-    'ADOPT', 'ADORE', 'ADORN', 'ADULT', 'AFFIX', 'AFOOT', 'AFTER', 'AGAIN', 'AGAPE', 'AGATE', 
-    'AGAVE', 'AGENT', 'AGILE',
+    'ADOPT', 'ADORE', 'ADORN', 'ADULT', 'AFFIX', 'AFIRE', 'AFOOT', 'AFTER', 'AGAIN', 'AGAPE', 
+    'AGATE', 'AGAVE', 'AGENT', 'AGILE',
     'AGING', 'AGLOW', 'AGONY', 'AGREE', 'AGREE', 'AHEAD', 'AISLE', 'ALARM', 'ALBUM', 'ALERT', 
     'ALIBI', 'ALIEN', 'ALIGN',
     'ALIKE', 'ALIVE', 'ALLEY', 'ALLOT', 'ALLOW', 'ALLOY', 'ALOFT', 'ALOHA', 'ALONE', 'ALONG', 
@@ -303,7 +303,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'VISTA'
+word_to_find = 'AFIRE'
 
 
 if word_to_find in my_list:
