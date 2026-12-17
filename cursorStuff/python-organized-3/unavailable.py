@@ -143,7 +143,8 @@ my_list = {
     'LADLE',
     'LAGER', 'LANCE', 'LANKY', 'LAPEL', 'LAPSE', 'LARGE', 'LARVA', 'LASER', 'LASSO', 'LATCH', 
     'LATER',
-    'LATHE', 'LATTE', 'LAUGH', 'LAYER', 'LEACH', 'LEAFY', 'LEAKY', 'LEAPT', 'LEARN', 'LEASE',
+    'LATHE', 'LATTE', 'LAUGH', 'LAYER', 'LAYUP', 'LEACH', 'LEAFY', 'LEAKY', 'LEAPT', 'LEARN', 
+    'LEASE',
     'LEASH', 'LEAST', 'LEAVE', 'LEDGE', 'LEECH', 'LEERY', 'LEFTY', 'LEGAL', 'LEGGY', 'LEMON', 
     'LEMUR',
     'LEVEL', 'LEVER', 'LIBEL', 'LIGHT', 'LIKEN', 'LILAC', 'LIMBO', 'LIMIT', 'LINEN', 'LINEN', 
@@ -303,7 +304,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'AFIRE'
+word_to_find = 'LAYUP'
 
 
 if word_to_find in my_list:
