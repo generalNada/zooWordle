@@ -1458,7 +1458,8 @@ export const combinedWords = [
     'KNOWN', 'KOALA', 'KRILL', 'LABEL', 'LABOR', 'LADEN', 'LADLE', 'LAGER', 'LAITY', 'LANCE', 
     'LANKY',
     'LAPEL', 'LAPSE', 'LARGE', 'LARVA', 'LASER', 'LASSO', 'LATCH', 'LATER', 'LATHE', 'LATTE',
-    'LAUGH', 'LAYER', 'LEACH', 'LEAFY', 'LEAKY', 'LEANT', 'LEAPT', 'LEARN', 'LEASE', 'LEASH',
+    'LAUGH', 'LAYER', 'LAYUP', 'LEACH', 'LEAFY', 'LEAKY', 'LEANT', 'LEAPT', 'LEARN', 'LEASE', 
+    'LEASH',
     'LEAST', 'LEAVE', 'LEDGE', 'LEECH', 'LEERY', 'LEFTY', 'LEGAL', 'LEGGY', 'LEMON', 'LEMUR',
     'LEPER', 'LEVEL', 'LEVER', 'LIBEL', 'LIEGE', 'LIGHT', 'LIKEN', 'LILAC', 'LIMBO', 'LIMIT',
     'LINEN', 'LINER', 'LINGO', 'LIPID', 'LITHE', 'LIVEN', 'LIVER', 'LIVID', 'LLAMA', 'LOAMY', 
@@ -2502,7 +2503,7 @@ export const dailyWordsLarge = [
     'LATEN', 'LATER', 'LATEX', 'LATHE', 'LATHI', 'LATHS', 'LATHY', 'LATKE', 'LATTE', 'LATUS',
     'LAUAN', 'LAUCH', 'LAUDS', 'LAUFS', 'LAUGH', 'LAUND', 'LAURA', 'LAVAL', 'LAVAS', 'LAVED',
     'LAVER', 'LAVES', 'LAVRA', 'LAVVY', 'LAWED', 'LAWER', 'LAWIN', 'LAWKS', 'LAWNS', 'LAWNY',
-    'LAXED', 'LAXER', 'LAXES', 'LAXLY', 'LAYED', 'LAYER', 'LAYIN', 'LAYUP', 'LAZAR', 'LAZED',
+    'LAXED', 'LAXER', 'LAXES', 'LAXLY', 'LAYED', 'LAYER', 'LAYIN', 'LAZAR', 'LAZED',
     'LAZES', 'LAZOS', 'LAZZI', 'LAZZO', 'LEACH', 'LEADS', 'LEADY', 'LEAFS', 'LEAFY', 'LEAKS',
     'LEAKY', 'LEAMS', 'LEANS', 'LEANT', 'LEANY', 'LEAPS', 'LEAPT', 'LEARE', 'LEARN', 'LEARS',
     'LEARY', 'LEASE', 'LEASH', 'LEAST', 'LEATS', 'LEAVE', 'LEAVY', 'LEAZE', 'LEBEN', 'LECCY',
@@ -26792,6 +26793,17 @@ export const wordleWords = [
         guess_5: "AFIRE",
         guess_6: null,
       },
+      { word: "LAYUP",  
+        gameDate: "12/16/26",
+        myScore: 3,
+        wordNumber: 2006,
+        guess_1: "CLEAT",
+        guess_2: "SADLY",
+        guess_3: "LAYUP",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26811,7 +26823,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 15, 2026: Trump sux dykk000000000! AFIRE")
+console.log("December 16, 2026: Trump sux dykk000000000! LAYUP")
 
 console.log(wordleWords)
 
