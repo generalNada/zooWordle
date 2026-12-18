@@ -1611,8 +1611,8 @@ export const combinedWords = [
     'VINYL', 'VIOLA', 'VIPER', 'VIRAL', 'VIRUS', 'VISIT', 'VISOR', 'VISTA', 'VITAL', 'VITRO', 
     'VIVID',
     'VIXEN', 'VOCAL', 'VODKA', 'VOGUE', 'VOICE', 'VOILA', 'VOMIT', 'VOTER', 'VOUCH', 'VOWEL',
-    'VYING', 'WACKY', 'WAFER', 'WAGER', 'WAGON', 'WAIST', 'WAIVE', 'WAKEN', 'WALTZ', 'WARTY', 
-    'WASTE',
+    'VROOM', 'VYING', 'WACKY', 'WAFER', 'WAGER', 'WAGON', 'WAIST', 'WAIVE', 'WAKEN', 'WALTZ', 
+    'WARTY', 'WASTE',
     'WATCH', 'WATER', 'WAVER', 'WAXEN', 'WEARY', 'WEAVE', 'WEDGE', 'WEEDY', 'WEEPY', 'WEIGH', 
     'WEIRD',
     'WELCH', 'WELSH', 'WHACK', 'WHALE', 'WHARF', 'WHEAT', 'WHEEL', 'WHELK', 'WHELP', 'WHERE', 
@@ -3117,7 +3117,7 @@ export const dailyWordsLarge = [
     'VOICE', 'VOIDS', 'VOILA', 'VOILE', 'VOIPS', 'VOLAE', 'VOLAR', 'VOLED', 'VOLES',
     'VOLET', 'VOLKS', 'VOLTA', 'VOLTE', 'VOLTI', 'VOLTS', 'VOLVA', 'VOLVE', 'VOMER', 'VOMIT',
     'VOTED', 'VOTER', 'VOTES', 'VOUCH', 'VOUGE', 'VOULU', 'VOWED', 'VOWEL', 'VOWER', 'VOXEL',
-    'VOZHD', 'VRAIC', 'VRILS', 'VROOM', 'VROUS', 'VROUW', 'VROWS', 'VUGGS', 'VUGGY', 'VUGHS',
+    'VOZHD', 'VRAIC', 'VRILS', 'VROUS', 'VROUW', 'VROWS', 'VUGGS', 'VUGGY', 'VUGHS',
     'VUGHY', 'VULGO', 'VULNS', 'VULVA', 'VUTTY', 'VYING', 'WAACS', 'WACKE', 'WACKO', 'WACKS',
     'WACKY', 'WADDS', 'WADDY', 'WADED', 'WADER', 'WADES', 'WADGE', 'WADIS', 'WADTS', 'WAFER',
     'WAFFS', 'WAFTS', 'WAGED', 'WAGES', 'WAGGA', 'WAGON', 'WAGYU', 'WAHOO', 'WAIDE',
@@ -26804,6 +26804,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "VROOM",  
+        gameDate: "12/17/26",
+        myScore: 3,
+        wordNumber: 2007,
+        guess_1: "CLEAT",
+        guess_2: "MINOR",
+        guess_3: "VROOM",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26823,7 +26834,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 16, 2026: Trump sux dykk000000000! LAYUP")
+console.log("December 17, 2026: Trump sux dykk000000000! VROOM")
 
 console.log(wordleWords)
 
