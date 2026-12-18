@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'LAYUP'
+word = 'VROOM'
 
 
 if word in unused_list:
