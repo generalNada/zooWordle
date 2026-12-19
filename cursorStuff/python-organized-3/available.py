@@ -58,7 +58,7 @@ unused_list = [
     "SWASH", "SWEAR", "SWEPT", "SWIFT", "SWORE", "SYNOD", "TAINT", "TAKER", "TAMER",
     "TANGO", "TAROT", "TATTY", "TEARY", "TENET", "TEPEE", "TERRA", 
     "THONG", "TIGHT", "TIMID", "TONAL", "TONER", "TONGA",
-    "TORUS", "TRAMP", "TREAD", "TRIED", "TRUER", "TRUMP", "TUBAL",
+    "TORUS", "TRAMP", "TRIED", "TRUER", "TRUMP", "TUBAL",
     "TULLE", "TUMOR", "TWIXT", "TYING", "UNSET", "UNWED",
     "URINE", "UTILE", "VALOR", "VAPOR", "VAUNT", "VERSE", "VERSO", "VICAR", "VIGIL",
     "VIRUS", "VOMIT", "WAIVE", "WARTY",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'VROOM'
+word = 'TREAD'
 
 
 if word in unused_list:
