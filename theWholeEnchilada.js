@@ -1391,7 +1391,7 @@ export const combinedWords = [
     'DETOX', 'DEUCE', 'DEVIL', 'DIARY', 'DICEY', 'DIGIT', 'DILLY', 'DIMLY', 'DINER', 'DINGO',
     'DINGY', 'DIODE', 'DIRGE', 'DIRTY', 'DISCO', 'DITCH', 'DITTO', 'DITTY', 'DIVAN', 'DIVER',
     'DIVOT', 'DIZZY', 'DODGE', 'DODGY', 'DOGMA', 'DOING', 'DOLLY', 'DONOR', 'DONUT', 'DOPEY', 
-    'DORKY','DOUBT',
+    'DORKY', 'DOUBT',
     'DOUGH', 'DOWDY', 'DOWEL', 'DOWNY', 'DOWRY', 'DOZEN', 'DRAFT', 'DRAIN', 'DRAKE', 'DRAMA',
     'DRANK', 'DRAPE', 'DRAWL', 'DRAWN', 'DREAD', 'DREAM', 'DRECK', 'DRESS', 'DRIED', 'DRIER', 
     'DRIFT',
@@ -1855,7 +1855,7 @@ export const dailyWordsSmall = [
 'TORSO', 'TORTA', 'TORUS', 'TOTAL', 'TOTEM', 'TOUCH', 'TOUGH', 'TOWEL', 'TOWER', 'TOXIC', 
 'TOXIN',
 'TRACK', 'TRACT', 'TRADE', 'TRAIL', 'TRAIN', 'TRAIT', 'TRAMP', 'TRASH', 'TRAWL',
-'TREAD', 'TREAT', 'TREND', 'TRIAD', 'TRIAL', 'TRICE', 'TRICK', 'TRIED', 'TRIPE',
+'TREAT', 'TREND', 'TRIAD', 'TRIAL', 'TRICE', 'TRICK', 'TRIED', 'TRIPE',
 'TRITE', 'TROLL', 'TROOP', 'TROPE', 'TROUT', 'TROVE', 'TRUCK', 'TRUER', 'TRULY',
 'TRUMP', 'TRUSS', 'TRUST', 'TRUTH', 'TRYST', 'TUBAL', 'TUBER', 'TULIP', 'TULLE',
 'TUMOR', 'TUNIC', 'TURBO', 'TUTOR', 'TWANG', 'TWEAK', 'TWEED', 'TWICE', 'TWINE',
@@ -3052,7 +3052,7 @@ export const dailyWordsLarge = [
     'TOXIN', 'TOYED', 'TOYER', 'TOYON', 'TOYOS', 'TOZED', 'TOZES', 'TOZIE', 'TRABS', 
     'TRACK', 'TRACT', 'TRADE', 'TRADS', 'TRAGI', 'TRAIK', 'TRAIL', 'TRAIN', 'TRAIT', 'TRAMP',
     'TRAMS', 'TRANK', 'TRANQ', 'TRANS', 'TRANT', 'TRAPE', 'TRAPS', 'TRAPT', 'TRASH', 'TRASS',
-    'TRATS', 'TRATT', 'TRAVE', 'TRAWL', 'TRAYF', 'TRAYS', 'TREAD', 'TREAT', 'TRECK', 'TREED',
+    'TRATS', 'TRATT', 'TRAVE', 'TRAWL', 'TRAYF', 'TRAYS', 'TREAT', 'TRECK', 'TREED',
     'TREEN', 'TREES', 'TREFA', 'TREIF', 'TREKS', 'TREMA', 'TREMS', 'TREND', 'TRESS', 'TREST',
     'TRETS', 'TREWS', 'TREYF', 'TREYS', 'TRIAC', 'TRIAD', 'TRIAL', 'TRICE', 'TRICK',
     'TRIDE', 'TRIED', 'TRIER', 'TRIES', 'TRIFF', 'TRIGO', 'TRIGS', 'TRIKE', 'TRILD', 
@@ -26815,6 +26815,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "TREAD",  
+        gameDate: "12/18/26",
+        myScore: 2,
+        wordNumber: 2008,
+        guess_1: "CLEAT",
+        guess_2: "TREAD",
+        guess_3: null,
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26834,7 +26845,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 17, 2026: Trump sux dykk000000000! VROOM")
+console.log("December 18, 2026: Trump sux dykk000000000! TREAD")
 
 console.log(wordleWords)
 
