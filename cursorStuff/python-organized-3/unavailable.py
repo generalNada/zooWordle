@@ -252,8 +252,8 @@ my_list = {
     'STOLE', 'STOMP',
     'STONE', 'STONY', 'STOOD', 'STOOL', 'STORE', 'STORK', 'STORM', 'STORY', 'STOUT', 'STOUT', 
     'STOVE',
-    'STRAP', 'STRAW', 'STRAY', 'STREW', 'STRIP', 'STRUT', 'STUDY', 'STUFF', 'STUMP', 'STUNG', 
-    'STUNT', 'STYLE', 'SUAVE',
+    'STRAP', 'STRAW', 'STRAY', 'STREW', 'STRIP', 'STRUT', 'STUCK', 'STUDY', 'STUFF', 'STUMP', 
+    'STUNG', 'STUNT', 'STYLE', 'SUAVE',
     'SUEDE', 'SUGAR', 'SUITE', 'SULKY', 'SULLY', 'SUMAC', 'SUNNY', 'SUPER', 'SURER', 'SURGE',
     'SURLY', 'SUSHI', 'SWAMI', 'SWAMP', 'SWEAT', 'SWEEP', 'SWEET', 'SWELL', 'SWILL', 'SWINE', 
     'SWING', 'SWIRL',
@@ -304,7 +304,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'TREAD'
+word_to_find = 'STUCK'
 
 
 if word_to_find in my_list:
