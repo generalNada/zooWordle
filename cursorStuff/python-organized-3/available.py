@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'STUCK'
+word = 'NEXUS'
 
 
 if word in unused_list:
