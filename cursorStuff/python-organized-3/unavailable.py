@@ -169,8 +169,8 @@ my_list = {
     'MOUTH', 'MOVER', 'MOVIE', 'MOXIE', 'MUCKY', 'MUGGY', 'MULCH', 'MUNCH', 'MUMMY', 'MURAL', 
     'MURKY'  'MUSIC', 'MUSHY',
     'MUSTY', 'MYRRH', 'NADIR', 'NAÏVE', 'NANNY', 'NASAL', 'NASTY', 'NATAL', 'NAVAL', 'NAVEL',
-    'NEEDY', 'NEIGH', 'NERDY', 'NERVE', 'NERVY', 'NEVER', 'NEWLY', 'NICHE', 'NICER', 'NIECE',
-    'NIFTY', 'NIGHT', 'NINJA',
+    'NEEDY', 'NEIGH', 'NERDY', 'NERVE', 'NERVY', 'NEVER', 'NEWLY', 'NEXUS', 'NICHE', 'NICER', 
+    'NIECE', 'NIFTY', 'NIGHT', 'NINJA',
     'NINTH', 'NOBLE', 'NOBLY', 'NOISE', 'NOISY', 'NOMAD', 'NORTH', 'NOTCH', 'NOVEL', 'NUDGE', 
     'NUTTY', 'NYLON', 'NYMPH',
     'OASIS', 'OCCUR', 'OCEAN', 'OCTET', 'ODDLY', 'OFFAL', 'OFFER', 'OFTEN', 'OLDEN', 'OLDER', 
@@ -304,7 +304,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'STUCK'
+word_to_find = 'NEXUS'
 
 
 if word_to_find in my_list:
