@@ -99,8 +99,8 @@ my_list = {
     'FISHY', 'FIXER', 'FIZZY'  'FJORD',
     'FLAIL', 'FLAIR', 'FLAKE', 'FLAKY', 'FLANK', 'FLAME', 'FLARE', 'FLASH', 'FLASK', 'FLESH',
     'FLICK', 'FLING', 'FLINT', 'FLIRT', 'FLOAT', 'FLOCK', 'FLOOD', 'FLOOR', 'FLORA', 'FLOSS',
-    'FLOUR', 'FLOUT', 'FLOWN', 'FLUFF', 'FLUKE', 'FLUME', 'FLUME', 'FLUNG', 'FLUNK', 'FLUTE',
-    'FLYER',
+    'FLOUR', 'FLOUT', 'FLOWN', 'FLUFF', 'FLUKE', 'FLUME', 'FLUME', 'FLUNG', 'FLUNK', 'FLUSH', 
+    'FLUTE', 'FLYER',
     'FOAMY', 'FOCAL', 'FOCUS', 'FOCUS', 'FOGGY', 'FOIST', 'FOLIO', 'FOLLY', 'FORAY', 'FORCE', 
     'FORGE',
     'FORGO', 'FORTE', 'FORTH', 'FORTH', 'FORTY', 'FORUM', 'FOUND', 'FOYER', 'FRAIL', 'FRAME', 
@@ -304,7 +304,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'NEXUS'
+word_to_find = 'FLUSH'
 
 
 if word_to_find in my_list:
