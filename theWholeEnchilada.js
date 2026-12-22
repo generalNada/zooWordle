@@ -1710,7 +1710,7 @@ export const dailyWordsSmall = [
 'FJORD', 'FLACK', 'FLAIL', 'FLAIR', 'FLAKE', 'FLAKY', 'FLAME', 'FLANK', 'FLARE', 'FLASH',
 'FLASK', 'FLECK', 'FLEET', 'FLESH', 'FLICK', 'FLIER', 'FLING', 'FLINT', 'FLIRT', 'FLOAT',
 'FLOCK', 'FLOOD', 'FLOOR', 'FLORA', 'FLOSS', 'FLOUR', 'FLOUT', 'FLOWN', 'FLUFF', 'FLUID',
-'FLUNG', 'FLUNK', 'FLUSH', 'FLUTE', 'FLYER', 'FOAMY', 'FOCAL', 
+'FLUNG', 'FLUNK', 'FLUTE', 'FLYER', 'FOAMY', 'FOCAL', 
 'FOGGY', 'FOIST', 'FOLIO', 'FOLLY', 'FORAY', 'FORCE', 'FORGE', 'FORGO', 'FORTE', 
 'FORTY', 'FORUM', 'FOUND', 'FOYER', 'FRAIL', 'FRAME', 'FRANK', 'FRAUD', 'FREAK', 'FREED',
 'FREER', 'FRESH', 'FRIAR', 'FRIED', 'FRILL', 'FRISK', 'FRITZ', 'FROCK', 'FROND', 'FRONT',
@@ -2278,7 +2278,7 @@ export const dailyWordsLarge = [
     'FLISK', 'FLITE', 'FLITS', 'FLITT', 'FLOAT', 'FLOBS', 'FLOCK', 'FLOCS', 'FLOES', 'FLOGS',
     'FLONG', 'FLOOD', 'FLOOR', 'FLOPS', 'FLORA', 'FLORS', 'FLORY', 'FLOSH', 'FLOSS', 'FLOTA',
     'FLOTE', 'FLOUR', 'FLOUT', 'FLOWN', 'FLOWS', 'FLUBS', 'FLUED', 'FLUES', 'FLUEY', 'FLUFF',
-    'FLUID', 'FLUKY', 'FLUMP', 'FLUNG', 'FLUNK', 'FLUOR', 'FLURR', 'FLUSH',
+    'FLUID', 'FLUKY', 'FLUMP', 'FLUNG', 'FLUNK', 'FLUOR', 'FLURR', 
     'FLUTE', 'FLUTY', 'FLUYT', 'FLYBY', 'FLYER', 'FLYPE', 'FLYTE', 'FOALS', 'FOAMS', 'FOAMY',
     'FOCAL', 'FOEHN', 'FOGEY', 'FOGGY', 'FOGIE', 'FOGLE', 'FOGOU', 'FOHNS', 'FOIDS',
     'FOILS', 'FOINS', 'FOIST', 'FOLDS', 'FOLEY', 'FOLIA', 'FOLIC', 'FOLIE', 'FOLIO', 'FOLKS',
@@ -26849,6 +26849,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "FLUSH",  
+        gameDate: "12/21/26",
+        myScore: 2,
+        wordNumber: 2011,
+        guess_1: "CLEAT",
+        guess_2: "FLUSH",
+        guess_3: null,
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26868,7 +26879,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 20, 2026: Trump sux dykk000000000! NEXUS")
+console.log("December 21, 2026: Trump sux dykk000000000! FLUSH")
 
 console.log(wordleWords)
 
