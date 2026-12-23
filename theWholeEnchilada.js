@@ -1690,7 +1690,7 @@ export const dailyWordsSmall = [
 'DETOX', 'DEUCE', 'DEVIL', 'DIARY', 'DICEY', 'DIGIT', 'DILLY', 'DINER', 'DINGO',
 'DINGY', 'DIRGE', 'DIRTY', 'DISCO', 'DITCH', 'DITTO', 'DITTY', 'DIVAN', 
 'DODGE', 'DODGY', 'DOGMA', 'DOING', 'DOLLY', 'DONOR', 'DONUT', 'DOPEY', 'DOUBT',
-'DOUGH', 'DOWEL', 'DOWNY', 'DOWRY', 'DOZEN', 'DRAFT', 'DRAIN', 
+'DOUGH', 'DOWEL', 'DOWNY', 'DOWRY', 'DRAFT', 'DRAIN', 
 'DRANK', 'DRAPE', 'DRAWN', 'DREAD', 'DREAM', 'DRIED', 'DRIER', 'DRIFT',
 'DRILL', 'DRINK', 'DRIVE', 'DROIT', 'DROLL', 'DRONE', 'DROOL', 'DROOP', 'DROSS', 'DROVE',
 'DROWN', 'DRUID', 'DRYER', 'DUCHY', 'DULLY', 'DUMMY', 'DUMPY', 'DURUM',
@@ -2191,7 +2191,7 @@ export const dailyWordsLarge = [
     'DOUMS', 'DOUPS', 'DOURA', 'DOUSE', 'DOUTS', 'DOVED', 'DOVEN', 'DOVER', 'DOVES', 'DOVIE',
     'DOWAR', 'DOWDS', 'DOWED', 'DOWEL', 'DOWER', 'DOWIE', 'DOWLE', 'DOWLS', 'DOWLY',
     'DOWNA', 'DOWNS', 'DOWNY', 'DOWPS', 'DOWRY', 'DOWSE', 'DOWTS', 'DOXED', 'DOXES', 'DOXIE',
-    'DOYEN', 'DOYLY', 'DOZED', 'DOZEN', 'DOZER', 'DOZES', 'DRABS', 'DRACK', 'DRACO', 'DRAFF',
+    'DOYEN', 'DOYLY', 'DOZED', 'DOZER', 'DOZES', 'DRABS', 'DRACK', 'DRACO', 'DRAFF',
     'DRAFT', 'DRAGS', 'DRAIL', 'DRAIN', 'DRAMS', 'DRANK', 'DRANT', 'DRAPE',
     'DRAPS', 'DRATS', 'DRAVE', 'DRAWN', 'DRAWS', 'DRAYS', 'DREAD', 'DREAM', 'DREAR',
     'DREED', 'DREER', 'DREES', 'DREGS', 'DREKS', 'DRENT', 'DRERE', 'DREST',
@@ -26860,6 +26860,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "DOZEN",  
+        gameDate: "12/22/26",
+        myScore: 4,
+        wordNumber: 2012,
+        guess_1: "CLEAT",
+        guess_2: "SHIED",
+        guess_3: "ODDER",
+        guess_4: "DOZEN",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26879,7 +26890,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 21, 2026: Trump sux dykk000000000! FLUSH")
+console.log("December 22, 2026: Trump sux dykk000000000! DOZEN")
 
 console.log(wordleWords)
 
