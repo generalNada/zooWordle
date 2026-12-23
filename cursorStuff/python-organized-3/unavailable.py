@@ -78,8 +78,8 @@ my_list = {
     'DIVER', 'DIVOT', 'DIZZY', 'DODGE',
     'DODGY', 'DOGMA', 'DOING', 'DOLLY', 'DONOR', 'DONUT', 'DOPEY', 'DORKY', 'DOUBT', 'DOUGH', 
     'DOWDY', 'DOWEL',
-    'DOWRY', 'DOZEN', 'DRAFT', 'DRAIN', 'DRAKE', 'DRAMA', 'DRAPE', 'DRAWL', 'DRAWN', 'DREAD', 
-    'DREAM', 'DRECK', 'DRESS', 'DRILL', 'DRINK',
+    'DOWRY', 'DOZEN', 'DOZEN', 'DRAFT', 'DRAIN', 'DRAKE', 'DRAMA', 'DRAPE', 'DRAWL', 'DRAWN', 
+    'DREAD', 'DREAM', 'DRECK', 'DRESS', 'DRILL', 'DRINK',
     'DRIVE', 'DROLL', 'DRONE', 'DROOL', 'DROOP', 'DROVE', 'DRUNK', 'DRYER', 'DRYLY', 'DUCHY', 
     'DUMMY', 'DUNCE', 'DUSKY', 'DUSTY',
     'DUTCH', 'DUVET', 'DWARF', 'DWELL', 'DWELT', 'EAGER', 'EAGLE', 'EARLY', 'EARTH', 'EASEL',
@@ -304,7 +304,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'FLUSH'
+word_to_find = 'DOZEN'
 
 
 if word_to_find in my_list:
