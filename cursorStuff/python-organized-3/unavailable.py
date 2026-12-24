@@ -126,7 +126,8 @@ my_list = {
     'GUMMY', 'GUNKY', 'GUPPY', 'GUSTY', 'HABIT', 'HAIRY', 'HALVE', 'HANDY', 'HAPPY', 'HARDY', 
     'HARSH', 'HASTE', 'HASTY', 'HATCH', 'HATER', 'HAUNT', 'HAVEN', 'HAVOC', 'HAZEL', 'HEADY', 
     'HEART', 'HEARD',
-    'HEATH', 'HEAVE', 'HEAVY', 'HEFTY', 'HEIST', 'HELIX', 'HELLO', 'HENCE', 'HERON', 'HILLY',
+    'HEATH', 'HEAVE', 'HEAVY', 'HEFTY', 'HEDGE', 'HEIST', 'HELIX', 'HELLO', 'HENCE', 'HERON', 
+    'HILLY',
     'HINGE', 'HIPPO', 'HOARD', 'HOBBY', 'HOIST', 'HOLEY', 'HOLLY', 'HOMER', 'HONEY', 'HORDE', 
     'HORSE',
     'HOTEL', 'HOUND', 'HOUSE', 'HOVEL', 'HOVER', 'HOWDY', 'HUMAN', 'HUMID', 'HUMOR', 'HUMPH',
@@ -304,7 +305,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'DOZEN'
+word_to_find = 'HEDGE'
 
 
 if word_to_find in my_list:
