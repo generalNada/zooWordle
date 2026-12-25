@@ -1629,7 +1629,7 @@ export const combinedWords = [
 
 
 export const dailyWordsSmall = [
-'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABLED', 'ABODE', 'ABORT',
+'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABLED', 'ABORT',
 'ABOUT', 'ABOVE', 'ABUSE', 'ABYSS', 'ACORN', 'ACRID', 'ACTOR', 'ADAGE', 'ADAPT',
 'ADEPT', 'ADMIN', 'ADMIT', 'ADOBE', 'ADOPT', 'ADORE', 'ADULT', 'AFFIX', 
 'AFOUL', 'AFTER', 'AGAIN', 'AGAPE', 'AGATE', 'AGENT', 'AGILE', 'AGING', 'AGLOW',
@@ -1885,7 +1885,7 @@ export const dailyWordsLarge = [
     'AAHED', 'AALII', 'AARGH', 'AARTI', 'ABACA', 'ABACI', 'ABACK', 'ABACS', 'ABAFT', 'ABAKA',
     'ABAMP', 'ABAND', 'ABASE', 'ABASH', 'ABASK', 'ABATE', 'ABAYA', 'ABBAS', 'ABBED', 'ABBES',
     'ABBEY', 'ABBOT', 'ABCEE', 'ABEAM', 'ABEAR', 'ABELE', 'ABERS', 'ABETS', 'ABHOR', 'ABIDE',
-    'ABIES', 'ABLED', 'ABLER', 'ABLES', 'ABLET', 'ABLOW', 'ABMHO', 'ABODE', 'ABOHM', 'ABOIL',
+    'ABIES', 'ABLED', 'ABLER', 'ABLES', 'ABLET', 'ABLOW', 'ABMHO', 'ABOHM', 'ABOIL',
     'ABOMA', 'ABOON', 'ABORD', 'ABORE', 'ABORT', 'ABOUT', 'ABOVE', 'ABRAM', 'ABRAY', 'ABRIS',
     'ABSEY', 'ABSIT', 'ABUNA', 'ABUNE', 'ABUSE', 'ABUTS', 'ABUZZ', 'ABYES', 'ABYME', 'ABYSS',
     'ACARI', 'ACERB', 'ACERS', 'ACETA', 'ACHAR', 'ACHED', 'ACHES', 'ACHOO', 'ACIDS', 'ACIDY',
@@ -26882,6 +26882,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "ABODE",  
+        gameDate: "12/24/26",
+        myScore: 4,
+        wordNumber: 2014,
+        guess_1: "STEAL",
+        guess_2: "RAVEN",
+        guess_3: "MECCA",
+        guess_4: "ABODE",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26901,7 +26912,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 23, 2026: Trump sux dykk000000000! HEDGE")
+console.log("December 24, 2026: Trump sux dykk000000000! ABODE")
 
 console.log(wordleWords)
 
