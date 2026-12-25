@@ -1,5 +1,6 @@
 my_list = {
-    'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABOUT', 'ABOVE', 'ABYSS',
+    'ABACK', 'ABASE', 'ABATE', 'ABBEY', 'ABBOT', 'ABHOR', 'ABIDE', 'ABODE', 'ABOUT', 'ABOVE', 
+    'ABYSS',
     'ACORN', 'ACRID', 'ACTOR', 'ACUTE', 'ACUTE', 'ADAGE', 'ADAPT', 'ADEPT', 'ADMIN', 'ADMIT', 
     'ADOBE',
     'ADOPT', 'ADORE', 'ADORN', 'ADULT', 'AFFIX', 'AFIRE', 'AFOOT', 'AFTER', 'AGAIN', 'AGAPE', 
@@ -305,7 +306,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'HEDGE'
+word_to_find = 'ABODE'
 
 
 if word_to_find in my_list:
