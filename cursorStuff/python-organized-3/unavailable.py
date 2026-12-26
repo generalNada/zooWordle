@@ -257,8 +257,8 @@ my_list = {
     'STRAP', 'STRAW', 'STRAY', 'STREW', 'STRIP', 'STRUT', 'STUCK', 'STUDY', 'STUFF', 'STUMP', 
     'STUNG', 'STUNT', 'STYLE', 'SUAVE',
     'SUEDE', 'SUGAR', 'SUITE', 'SULKY', 'SULLY', 'SUMAC', 'SUNNY', 'SUPER', 'SURER', 'SURGE',
-    'SURLY', 'SUSHI', 'SWAMI', 'SWAMP', 'SWEAT', 'SWEEP', 'SWEET', 'SWELL', 'SWILL', 'SWINE', 
-    'SWING', 'SWIRL',
+    'SURLY', 'SUSHI', 'SWAMI', 'SWAMP', 'SWEAT', 'SWEEP', 'SWEET', 'SWELL', 'SWIFT', 'SWILL', 
+    'SWINE', 'SWING', 'SWIRL',
     'SWISH', 'SWOON', 'SWOOP', 'SWORD', 'SWORN', 'SWUNG', 'SYRUP', 'TABBY', 'TABLE', 'TABOO', 
     'TACIT',
     'TACKY', 'TAFFY', 'TAKEN', 'TALLY', 'TALON', 'TANGY', 'TAPER', 'TAPIR', 'TARDY', 'TASTE',
@@ -306,7 +306,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'ABODE'
+word_to_find = 'SWIFT'
 
 
 if word_to_find in my_list:
