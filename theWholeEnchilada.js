@@ -1794,7 +1794,7 @@ export const dailyWordsSmall = [
 'QUILL', 'QUILT', 'QUIRK', 'QUITE', 'QUOTA', 'QUOTE', 'QUOTH', 'RABBI', 'RABID', 'RACER',
 'RADII', 'RADIO', 'RAINY', 'RAISE', 'RAJAH', 'RALPH', 'RAMEN', 'RANCH',
 'RANGE', 'RAPID', 'RARER', 'RASPY', 'RATIO', 'RATTY', 'RAVEN', 'RAYON', 'RAZOR',
-'REACH', 'REACT', 'READY', 'REALM', 'REARM', 'REBAR', 'REBEL', 'REBUS', 'REBUT', 'RECAP',
+'REACH', 'READY', 'REALM', 'REARM', 'REBAR', 'REBEL', 'REBUS', 'REBUT', 'RECAP',
 'RECUR', 'RECUT', 'REEDY', 'REFER', 'REFIT', 'REGAL', 'REIGN', 'RELAX', 'RELAY',
 'RELIC', 'REMIT', 'RENAL', 'RENEW', 'REPAY', 'REPEL', 'RERUN', 'RESIN',
 'RETCH', 'RETRO', 'RETRY', 'REUSE', 'REVEL', 'REVUE', 'RHINO', 'RHYME', 'RICER', 'RIDER',
@@ -2788,7 +2788,7 @@ export const dailyWordsLarge = [
     'RATIO', 'RATOO', 'RATOS', 'RATTY', 'RATUS', 'RAUNS', 'RAUPO', 'RAVED', 'RAVEL', 'RAVEN',
     'RAVER', 'RAVES', 'RAVEY', 'RAVIN', 'RAWER', 'RAWIN', 'RAWLY', 'RAWNS', 'RAXED', 'RAXES',
     'RAYAH', 'RAYAS', 'RAYED', 'RAYLE', 'RAYNE', 'RAYON', 'RAZED', 'RAZEE', 'RAZER', 'RAZES',
-    'RAZOO', 'RAZOR', 'REACH', 'REACT', 'READD', 'READS', 'READY', 'REAIS', 'REAKS', 'REALM',
+    'RAZOO', 'RAZOR', 'REACH', 'READD', 'READS', 'READY', 'REAIS', 'REAKS', 'REALM',
     'REALO', 'REALS', 'REAME', 'REAMS', 'REAMY', 'REANS', 'REAPS', 'REARM', 'REARS', 'REAST',
     'REATA', 'REATE', 'REAVE', 'REBAR', 'REBBE', 'REBEC', 'REBEL', 'REBID', 'REBIT', 'REBOP',
     'REBUS', 'REBUT', 'REBUY', 'RECAL', 'RECAP', 'RECCE', 'RECCO', 'RECCY', 'RECIT', 'RECKS',
@@ -26904,6 +26904,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "REACT",  
+        gameDate: "12/26/26",
+        myScore: 3,
+        wordNumber: 2016,
+        guess_1: "CASTE",
+        guess_2: "ECLAT",
+        guess_3: "REACT",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26923,7 +26934,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 25, 2026: Trump sux dykk000000000! SWIFT")
+console.log("December 26, 2026: Trump sux dykk000000000! REACT")
 
 console.log(wordleWords)
 
