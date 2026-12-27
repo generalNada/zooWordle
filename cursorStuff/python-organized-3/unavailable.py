@@ -204,8 +204,8 @@ my_list = {
     'QUITE', 'QUOTA', 'QUOTE', 'RABID', 'RACER', 'RADAR', 'RADIO', 'RAINY', 'RAISE', 'RALLY',
     'RAMEN', 
     'RANCH',
-    'RANDY', 'RANGE', 'RAPID', 'RATIO', 'RATTY', 'RAYON', 'REACH', 'REACT', 'READY', 'REALM', 
-    'REBEL',
+    'RANDY', 'RANGE', 'RAPID', 'RATIO', 'RATTY', 'RAYON', 'REACH', 'REACT', 'REACT', 'READY', 
+    'REALM', 'REBEL',
     'REBUS', 'REBUT', 'RECAP', 'RECUR', 'REFER', 'REGAL', 'REHAB', 'RELAX', 'RELAY', 'RELIC', 
     'REMAP', 'REMIT', 'REMIX',
     'RENEW', 'REPAY', 'REPEL', 'REPLY', 'RERUN', 'RESET', 'RESIN', 'RETCH', 'RETRO', 'RETRY', 
@@ -306,7 +306,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'SWIFT'
+word_to_find = 'REACT'
 
 
 if word_to_find in my_list:
