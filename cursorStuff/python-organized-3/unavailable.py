@@ -123,7 +123,8 @@ my_list = {
     'GREEN', 'GREET', 'GRIEF', 'GRIFT', 'GRILL', 'GRIND', 'GRIME', 'GRIMY', 'GRIPE', 'GRIPE', 
     'GRIST', 'GROIN', 'GROAN',
     'GROOM', 'GROSS', 'GROUP', 'GROUT', 'GROVE', 'GROWL', 'GROWN', 'GRUEL', 'GRUFF', 'GUANO',
-    'GUARD', 'GUAVA', 'GUESS', 'GUEST', 'GUIDE', 'GUILD', 'GUILE', 'GUISE', 'GULLY', 'GUMBO',
+    'GUARD', 'GUAVA', 'GUESS', 'GUEST', 'GUIDE', 'GUILD', 'GUILE', 'GUILT', 'GUISE', 'GULLY', 
+    'GUMBO',
     'GUMMY', 'GUNKY', 'GUPPY', 'GUSTY', 'HABIT', 'HAIRY', 'HALVE', 'HANDY', 'HAPPY', 'HARDY', 
     'HARSH', 'HASTE', 'HASTY', 'HATCH', 'HATER', 'HAUNT', 'HAVEN', 'HAVOC', 'HAZEL', 'HEADY', 
     'HEART', 'HEARD',
@@ -306,7 +307,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'REACT'
+word_to_find = 'GUILT'
 
 
 if word_to_find in my_list:
