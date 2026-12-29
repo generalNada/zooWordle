@@ -232,8 +232,8 @@ my_list = {
     'SHOWY', 'SHRED', 'SHRUB', 'SHRUG', 'SHUCK', 'SHUNT', 'SHYLY', 'SIEGE', 'SIGHT', 'SILLY',
     'SINCE', 'SINGE', 'SIREN', 'SISSY', 'SITAR', 'SIXTH', 'SKATE', 'SKILL', 'SKIMP', 'SKIER', 
     'SKIFF',
-    'SKIRT', 'SKULL', 'SKUNK', 'SLANG', 'SLATE', 'SLEEK', 'SLEEP', 'SLICE', 'SLICK', 'SLIDE',
-    'SLIME', 'SLING', 'SLOOP', 'SLOPE', 'SLOSH',
+    'SKIRT', 'SKULL', 'SKUNK', 'SLANG', 'SLATE', 'SLEEK', 'SLEEP', 'SLEET', 'SLICE', 'SLICK', 
+    'SLIDE', 'SLIME', 'SLING', 'SLOOP', 'SLOPE', 'SLOSH',
     'SLOTH', 'SLUMP', 'SLUNG', 'SLUSH', 'SMALL', 'SMART', 'SMASH', 'SMEAR', 'SMELL', 'SMELT', 
     'SMILE', 'SMILE', 'SMIRK',
     'SMITE', 'SMITH', 'SMOCK', 'SMOKE', 'SMOKY', 'SNACK', 'SNAFU', 'SNAIL', 'SNAKE', 'SNAKY', 
@@ -307,7 +307,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'GUILT'
+word_to_find = 'SLEET'
 
 
 if word_to_find in my_list:
