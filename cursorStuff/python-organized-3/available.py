@@ -49,7 +49,7 @@ unused_list = [
     "SETUP", "SEWER", "SHALE", "SHALT", "SHARK", "SHEEN", 
     "SHEER", "SHEIK", "SHIED", "SHINY", "SHIRT", "SHOCK", "SHOOK", "SHOOT",
     "SHREW", "SIEVE", "SIGMA", "SILKY", "SINEW", "SIXTY", "SKEIN", "SKULK", "SLACK", "SLAIN",
-    "SLANT", "SLASH", "SLAVE", "SLEET", "SLEPT", "SLIMY",
+    "SLANT", "SLASH", "SLAVE", "SLEPT", "SLIMY",
     "SLINK", "SLUNK", "SLURP", "SLYLY", "SMACK", "SMOTE",
     "SNIFF", "SNUCK", "SNUFF", "SOAPY", 
     "SOOTH", "SOOTY", "SPANK", "SPAWN", "SPERM", "SPIED", "SPIKY", "SPILT", "SPOOK", "SPREE",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'GUILT'
+word = 'SLEET'
 
 
 if word in unused_list:
