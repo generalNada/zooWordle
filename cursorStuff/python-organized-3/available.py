@@ -27,7 +27,7 @@ unused_list = [
     "GROPE", "GROWN", "GRUNT", "GULCH", "GUSTO", "GUTSY", "GYPSY", "HAREM",
     "HARPY", "HARRY", "HAUTE", "HIPPY", "HITCH", "HONOR", "HOOCH", "HORNY",
     "HOTLY", "HUMUS", "HUSKY", "HUSSY", "HYDRO", "HYMEN", "ICILY", "IDIOT", "IDYLL", "ILIAC",
-    "IMPLY", "INGOT", "INTRO", "ISSUE", "JETTY", "JUICY", "JUNTA", "JUNTO",
+    "INGOT", "INTRO", "ISSUE", "JETTY", "JUICY", "JUNTA", "JUNTO",
     "JUROR", "KAPPA", "KINKY", "KITTY", "KNEED", "LEANT", "LEPER",
     "LIEGE", "LIPID", "LOGIN", "LUMEN",
     "LUPUS", "LURCH", "LYMPH", "LYRIC", "MACRO", "MAMMA", "MAMMY", "MANGE", "MANGY",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'SLEET'
+word = 'IMPLY'
 
 
 if word in unused_list:
