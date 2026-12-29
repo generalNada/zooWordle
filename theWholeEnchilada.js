@@ -1736,7 +1736,7 @@ export const dailyWordsSmall = [
 'HOWDY',
 'HUMAN', 'HUMID', 'HUMOR', 'HUMPH', 'HUMUS', 'HUNCH', 'HUNKY', 'HURRY', 'HUSKY', 'HUSSY',
 'HUTCH', 'HYDRO', 'HYENA', 'HYMEN', 'HYPER', 'ICILY', 'ICING', 'IDEAL', 'IDIOM', 'IDIOT',
-'IDLER', 'IDYLL', 'IGLOO', 'ILIAC', 'IMAGE', 'IMBUE', 'IMPEL', 'IMPLY', 'INANE', 'INBOX',
+'IDLER', 'IDYLL', 'IGLOO', 'ILIAC', 'IMAGE', 'IMBUE', 'IMPEL', 'INANE', 'INBOX',
 'INCUR', 'INDEX', 'INDIE', 'INEPT', 'INERT', 'INFER', 'INGOT', 'INLAY', 'INNER',
 'INPUT', 'INTER', 'INTRO', 'IONIC', 'IRATE', 'IRONY', 'ISLET', 'ISSUE', 'ITCHY', 
 'JAUNT', 'JAZZY', 'JELLY', 'JERKY', 'JETTY', 'JEWEL', 'JIFFY', 'JOINT', 'JOKER',
@@ -2422,7 +2422,7 @@ export const dailyWordsLarge = [
     'IKANS', 'IKATS', 'IKONS', 'ILEAC', 'ILEAL', 'ILEUM', 'ILEUS', 'ILIAC', 'ILIAD', 'ILIAL',
     'ILIUM', 'ILLER', 'ILLTH', 'IMAGE', 'IMAGO', 'IMAMS', 'IMARI', 'IMAUM', 'IMBAR', 'IMBED',
     'IMBUE', 'IMIDE', 'IMIDO', 'IMIDS', 'IMINE', 'IMINO', 'IMMEW', 'IMMIT', 'IMMIX', 'IMPED',
-    'IMPEL', 'IMPIS', 'IMPLY', 'IMPOT', 'IMPRO', 'IMSHI', 'IMSHY', 'INANE', 'INAPT', 'INARM',
+    'IMPEL', 'IMPIS', 'IMPOT', 'IMPRO', 'IMSHI', 'IMSHY', 'INANE', 'INAPT', 'INARM',
     'INBOX', 'INBYE', 'INCEL', 'INCLE', 'INCOG', 'INCUR', 'INCUS', 'INCUT', 'INDEW', 'INDEX',
     'INDIA', 'INDIE', 'INDOL', 'INDOW', 'INDRI', 'INDUE', 'INEPT', 'INERM', 'INERT', 'INFER',
     'INFIX', 'INFOS', 'INFRA', 'INGAN', 'INGLE', 'INGOT', 'INION', 'INKED', 'INKER', 'INKLE',
@@ -26936,6 +26936,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "IMPLY",  
+        gameDate: "12/29/26",
+        myScore: 3,
+        wordNumber: 2019,
+        guess_1: "SCALY",
+        guess_2: "AGLOW",
+        guess_3: "IMPLY",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26955,7 +26966,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 28, 2026: Trump sux dykk000000000! SLEET")
+console.log("December 29, 2026: Trump sux dykk000000000! IMPLY")
 
 console.log(wordleWords)
 
