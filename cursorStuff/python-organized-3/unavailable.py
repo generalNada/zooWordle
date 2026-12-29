@@ -134,7 +134,8 @@ my_list = {
     'HORSE',
     'HOTEL', 'HOUND', 'HOUSE', 'HOVEL', 'HOVER', 'HOWDY', 'HUMAN', 'HUMID', 'HUMOR', 'HUMPH',
     'HUNCH', 'HUNKY', 'HURRY', 'HUTCH', 'HYDRA', 'HYENA', 'HYPER', 'ICING', 'IDEAL', 'IDIOM',
-    'IDLER', 'IGLOO', 'IMAGE', 'IMBUE', 'IMPEL', 'INANE', 'INBOX', 'INCUR', 'INDEX', 'INDIE',
+    'IDLER', 'IGLOO', 'IMAGE', 'IMBUE', 'IMPEL', 'IMPLY', 'INANE', 'INBOX', 'INCUR', 'INDEX', 
+    'INDIE',
     'INEPT', 'INERT', 'INFER', 'INLAY', 'INLET', 'INNER', 'INPUT', 'INTEL', 'INTER', 'INTRO', 
     'IONIC', 'IRATE',
     'IRONY', 'ISLET', 'ITCHY', 'IVORY', 'IVORY', 'JAUNT', 'JAZZY', 'JELLY', 'JERKY', 'JEWEL', 
@@ -307,7 +308,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'SLEET'
+word_to_find = 'IMPLY'
 
 
 if word_to_find in my_list:
