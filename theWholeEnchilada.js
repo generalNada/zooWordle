@@ -1820,8 +1820,7 @@ export const dailyWordsSmall = [
 'SISSY', 'SIXTH', 'SIXTY', 'SKATE', 'SKEIN', 'SKIER', 'SKIFF', 'SKILL', 'SKIMP', 'SKIRT', 
 'SKULK',
 'SKUNK', 'SLACK', 'SLAIN', 'SLANG', 'SLANT', 'SLASH', 'SLATE', 'SLAVE', 'SLEEK', 
-'SLEEP',
-'SLEET', 'SLEPT', 'SLICE', 'SLIMY', 'SLINK', 
+'SLEEP', 'SLEPT', 'SLICE', 'SLIMY', 'SLINK', 
 'SLOPE', 'SLOSH', 'SLOTH', 'SLUMP', 'SLUNG', 'SLUNK', 'SLURP', 'SLYLY', 'SMACK',
 'SMALL', 'SMART', 'SMASH', 'SMEAR', 'SMELT', 'SMIRK', 'SMITE', 'SMITH',
 'SMOCK', 'SMOKE', 'SMOTE', 'SNACK', 'SNAFU', 'SNAIL', 'SNAKE', 'SNAKY', 'SNARE',
@@ -2911,7 +2910,7 @@ export const dailyWordsLarge = [
     'SKULK', 'SKUNK', 'SKYED', 'SKYER', 'SKYEY', 'SKYFS', 'SKYRE', 'SKYRS', 'SKYTE',
     'SLABS', 'SLACK', 'SLADE', 'SLAES', 'SLAGS', 'SLAID', 'SLAIN', 'SLAKE', 'SLAMS', 'SLANE',
     'SLANG', 'SLANK', 'SLANT', 'SLAPS', 'SLART', 'SLASH', 'SLATE', 'SLATS', 'SLATY', 'SLAVE',
-    'SLAWS', 'SLAYS', 'SLEBS', 'SLEDS', 'SLEEK', 'SLEEP', 'SLEER', 'SLEET', 'SLEPT', 'SLEWS',
+    'SLAWS', 'SLAYS', 'SLEBS', 'SLEDS', 'SLEEK', 'SLEEP', 'SLEER', 'SLEPT', 'SLEWS',
     'SLEYS', 'SLICE', 'SLIER', 'SLILY', 'SLIMS', 'SLIMY',
     'SLINK', 'SLIPE', 'SLIPS', 'SLIPT', 'SLISH', 'SLITS', 'SLIVE', 'SLOAN', 'SLOBS', 'SLOES',
     'SLOGS', 'SLOID', 'SLOJD', 'SLOMO', 'SLOOM', 'SLOOT', 'SLOPE', 'SLOPS', 'SLOPY',
@@ -26926,6 +26925,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "SLEET",  
+        gameDate: "12/28/26",
+        myScore: 2,
+        wordNumber: 2018,
+        guess_1: "PULSE",
+        guess_2: "GUILT",
+        guess_3: null,
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26945,7 +26955,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 27, 2026: Trump sux dykk000000000! GUILT")
+console.log("December 28, 2026: Trump sux dykk000000000! SLEET")
 
 console.log(wordleWords)
 
