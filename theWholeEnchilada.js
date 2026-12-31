@@ -1849,7 +1849,7 @@ export const dailyWordsSmall = [
 'THANK', 'THEIR', 'THEME', 'THERE', 'THESE', 'THICK', 'THIEF', 'THIGH',
 'THING', 'THINK', 'THIRD', 'THONG', 'THORN', 'THOSE', 'THREE', 'THREW', 'THROB', 'THROW',
 'THRUM', 'THUMP', 'THYME', 'TIARA', 'TIBIA', 'TIDAL', 'TIGER', 'TIGHT', 'TILDE',
-'TIMER', 'TIMID', 'TINGE', 'TINNY', 'TIPSY', 'TITAN', 'TITHE', 'TITLE', 'TIZZY', 'TOAST', 
+'TIMER', 'TINGE', 'TINNY', 'TIPSY', 'TITAN', 'TITHE', 'TITLE', 'TIZZY', 'TOAST', 
 'TODAY',
 'TONAL', 'TONER', 'TONGA', 'TONIC', 'TOOTH', 'TOPAZ', 'TOPIC', 'TORCH',
 'TORSO', 'TORTA', 'TORUS', 'TOTAL', 'TOTEM', 'TOUCH', 'TOUGH', 'TOWEL', 'TOWER', 'TOXIC', 
@@ -3032,7 +3032,7 @@ export const dailyWordsLarge = [
     'TICKY', 'TIDAL', 'TIDDY', 'TIDED', 'TIDES', 'TIERS', 'TIFFS', 'TIFOS', 'TIFTS', 'TIGER',
     'TIGES', 'TIGHT', 'TIGON', 'TIKAS', 'TIKES', 'TIKIS', 'TIKKA', 'TILAK', 'TILDE', 'TILED',
     'TILER', 'TILES', 'TILLS', 'TILLY', 'TILTH', 'TILTS', 'TIMBO', 'TIMED', 'TIMER', 'TIMES',
-    'TIMID', 'TIMON', 'TIMPS', 'TINAS', 'TINCT', 'TINDS', 'TINEA', 'TINED', 'TINES', 'TINGE',
+    'TIMON', 'TIMPS', 'TINAS', 'TINCT', 'TINDS', 'TINEA', 'TINED', 'TINES', 'TINGE',
     'TINGS', 'TINKS', 'TINNY', 'TINTS', 'TINTY', 'TIPIS', 'TIPPY', 'TIPSY', 'TIRED', 'TIRES',
     'TIRLS', 'TIROS', 'TIRRS', 'TITAN', 'TITCH', 'TITER', 'TITHE', 'TITIS', 'TITLE', 'TITRE',
     'TITTY', 'TITUP', 'TIYIN', 'TIYNS', 'TIZES', 'TIZZY', 'TOADS', 'TOAST', 'TOAZE',
@@ -26947,6 +26947,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "TIMID",  
+        gameDate: "12/30/26",
+        myScore: 4,
+        wordNumber: 2020,
+        guess_1: "CASTE",
+        guess_2: "HOTLY",
+        guess_3: "GRUNT",
+        guess_4: "TIMID",
+        guess_5: null,
+        guess_6: null,
+      },
 
 
  
@@ -26966,7 +26977,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 29, 2026: Trump sux dykk000000000! IMPLY")
+console.log("December 30, 2026: Trump sux dykk000000000! TIMID")
 
 console.log(wordleWords)
 
