@@ -228,8 +228,8 @@ my_list = {
     'SHAME', 'SHANK',
     'SHAPE', 'SHARD', 'SHARE', 'SHARP', 'SHAVE', 'SHAWL', 'SHEAF', 'SHEAR', 'SHEEP', 'SHEET', 
     'SHELF', 'SHELL',
-    'SHIFT', 'SHILL', 'SHINE', 'SHIRE', 'SHIRK', 'SHOAL', 'SHONE', 'SHORE', 'SHORN', 'SHORT', 
-    'SHOUT', 'SHOVE', 'SHOWN',
+    'SHIFT', 'SHILL', 'SHINE', 'SHINY', 'SHIRE', 'SHIRK', 'SHOAL', 'SHONE', 'SHORE', 'SHORN', 
+    'SHORT', 'SHOUT', 'SHOVE', 'SHOWN',
     'SHOWY', 'SHRED', 'SHRUB', 'SHRUG', 'SHUCK', 'SHUNT', 'SHYLY', 'SIEGE', 'SIGHT', 'SILLY',
     'SINCE', 'SINGE', 'SIREN', 'SISSY', 'SITAR', 'SIXTH', 'SKATE', 'SKILL', 'SKIMP', 'SKIER', 
     'SKIFF',
@@ -308,7 +308,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'TIMID'
+word_to_find = 'SHINY'
 
 
 if word_to_find in my_list:
