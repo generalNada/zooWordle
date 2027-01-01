@@ -1812,7 +1812,7 @@ export const dailyWordsSmall = [
 'SENSE', 'SERUM', 'SERVE', 'SETUP', 'SEVEN', 'SEVER', 'SEWER', 
 'SHADE', 'SHAFT', 'SHAKE', 'SHAKY', 'SHALE', 'SHALL', 'SHALT', 'SHAME', 'SHANK',
 'SHAPE', 'SHARD', 'SHARE', 'SHARK', 'SHARP', 'SHAVE', 'SHAWL', 'SHEAR', 'SHEEN', 
-'SHEER', 'SHEET', 'SHEIK', 'SHELF', 'SHELL', 'SHIED', 'SHIFT', 'SHINE', 'SHINY', 'SHIRE',
+'SHEER', 'SHEET', 'SHEIK', 'SHELF', 'SHELL', 'SHIED', 'SHIFT', 'SHINE', 'SHIRE',
 'SHIRK', 'SHIRT', 'SHIVA', 'SHOCK', 'SHOOK', 'SHOOT', 'SHORE', 'SHORN',
 'SHORT',
 'SHOVE', 'SHOWN', 'SHOWY', 'SHREW', 'SHRUB', 'SHRUG', 'SHUCK', 'SHUNT', 'SHUSH', 'SHYLY',
@@ -2882,7 +2882,7 @@ export const dailyWordsLarge = [
     'SHAWS', 'SHAYA', 'SHAYS', 'SHCHI', 'SHEAL', 'SHEAR', 'SHEAS', 'SHEDS', 'SHEEL',
     'SHEEN', 'SHEER', 'SHEET', 'SHEIK', 'SHELF', 'SHELL', 'SHEND', 'SHENT', 'SHEOL',
     'SHERD', 'SHERE', 'SHERO', 'SHETS', 'SHEVA', 'SHEWN', 'SHEWS', 'SHIAI', 'SHIED', 'SHIEL',
-    'SHIER', 'SHIES', 'SHIFT', 'SHILY', 'SHIMS', 'SHINE', 'SHINS', 'SHINY', 'SHIPS',
+    'SHIER', 'SHIES', 'SHIFT', 'SHILY', 'SHIMS', 'SHINE', 'SHINS', 'SHIPS',
     'SHIRE', 'SHIRK', 'SHIRR', 'SHIRS', 'SHIRT', 'SHISH', 'SHISO', 'SHIST', 'SHITE', 'SHITS',
     'SHIUR', 'SHIVA', 'SHIVE', 'SHIVS', 'SHLEP', 'SHLUB', 'SHMEK', 'SHMOE', 'SHOAT',
     'SHOCK', 'SHOED', 'SHOER', 'SHOES', 'SHOGI', 'SHOGS', 'SHOJI', 'SHOJO', 'SHOLA', 
@@ -26958,6 +26958,18 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "SHINY",  
+        gameDate: "12/31/26",
+        myScore: 3,
+        wordNumber: 2021,
+        guess_1: "CLEAT",
+        guess_2: "DYING",
+        guess_3: "SHINY",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
+
 
 
  
@@ -26977,7 +26989,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 30, 2026: Trump sux dykk000000000! TIMID")
+console.log("December 31, 2026: Trump sux dykk000000000! SHINY")
 
 console.log(wordleWords)
 
