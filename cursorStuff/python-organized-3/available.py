@@ -30,7 +30,7 @@ unused_list = [
     "INGOT", "INTRO", "ISSUE", "JETTY", "JUICY", "JUNTA", "JUNTO",
     "JUROR", "KAPPA", "KINKY", "KITTY", "KNEED", "LEANT", "LEPER",
     "LIEGE", "LIPID", "LOGIN", "LUMEN",
-    "LUPUS", "LURCH", "LYMPH", "LYRIC", "MACRO", "MAMMA", "MAMMY", "MANGE", "MANGY",
+    "LUPUS", "LURCH", "LYMPH", "MACRO", "MAMMA", "MAMMY", "MANGE", "MANGY",
     "MEATY", "MECCA", "MELEE", "MILKY", "MINIM", "MINOR", "MISSY", "MOODY", "MORON",
     "MOWER", "MUCUS", "MUDDY", "MUSKY", "NACHO",
     "NEWER", "NINNY", "NOOSE", "NOSEY", "OAKEN",
@@ -67,7 +67,7 @@ unused_list = [
     "WRING", "WRYLY", "ZONAL"
 ]
 
-word = 'SHINY'
+word = 'LYRIC'
 
 
 if word in unused_list:
