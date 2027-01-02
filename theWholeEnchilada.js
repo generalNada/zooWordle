@@ -1752,7 +1752,7 @@ export const dailyWordsSmall = [
 'LOCAL', 'LOCUS', 'LODGE', 'LOFTY', 'LOGIC', 'LOGIN', 'LOOPY', 'LORDY', 'LORIS',
 'LOSER', 'LOUSE', 'LOUSY', 'LOVER', 'LOWER', 'LOWLY', 'LOYAL', 'LUCID', 'LUCKY',
 'LUMEN', 'LUMPY', 'LUNAR', 'LUNCH', 'LUNGE', 'LUPUS', 'LURCH', 'LURID', 'LUSTY', 'LYING',
-'LYMPH', 'LYRIC', 'MACAW', 'MACHO', 'MACRO', 'MADAM', 'MADLY', 'MAGIC', 'MAGMA',
+'LYMPH', 'MACAW', 'MACHO', 'MACRO', 'MADAM', 'MADLY', 'MAGIC', 'MAGMA',
 'MAIZE', 'MAKER', 'MAMBO', 'MAMMA', 'MAMMY', 'MANGA', 'MANGE', 'MANGO', 'MANGY',
 'MANIA', 'MANIC', 'MANLY', 'MANOR', 'MAPLE', 'MARCH', 'MARRY', 'MARSH', 'MASON', 'MASSE',
 'MATCH', 'MATEY', 'MATTE', 'MAUVE', 'MAXIM', 'MAYBE', 'MAYOR', 'MEALY', 'MEANT', 'MEATY',
@@ -2546,7 +2546,7 @@ export const dailyWordsLarge = [
     'LURES', 'LUREX', 'LURGI', 'LURGY', 'LURID', 'LURKS', 'LURRY', 'LURVE', 'LUSER', 'LUSHY',
     'LUSKS', 'LUSTS', 'LUSTY', 'LUSUS', 'LUTEA', 'LUTED', 'LUTER', 'LUTES',
     'LUVVY', 'LUXED', 'LUXER', 'LUXES', 'LWEIS', 'LYAMS', 'LYARD', 'LYART', 'LYASE', 'LYCEA',
-    'LYCEE', 'LYCRA', 'LYING', 'LYMES', 'LYMPH', 'LYNCH', 'LYNES', 'LYRES', 'LYRIC', 'LYSED',
+    'LYCEE', 'LYCRA', 'LYING', 'LYMES', 'LYMPH', 'LYNCH', 'LYNES', 'LYRES', 'LYSED',
     'LYSES', 'LYSIN', 'LYSIS', 'LYSOL', 'LYSSA', 'LYTED', 'LYTES', 'LYTHE', 'LYTIC', 'LYTTA',
     'MAAED', 'MAARE', 'MAARS', 'MABES', 'MACAS', 'MACAW', 'MACED', 'MACER', 'MACES', 'MACHE',
     'MACHI', 'MACHO', 'MACHS', 'MACKS', 'MACLE', 'MACON', 'MACRO', 'MADAM', 'MADGE', 'MADID',
@@ -26969,6 +26969,17 @@ export const wordleWords = [
         guess_5: null,
         guess_6: null,
       },
+      { word: "LYRIC",  
+        gameDate: "1/1/26",
+        myScore: 3,
+        wordNumber: 2022,
+        guess_1: "STEAL",
+        guess_2: "GIRLY",
+        guess_3: "LYRIC",
+        guess_4: null,
+        guess_5: null,
+        guess_6: null,
+      },
 
 
 
@@ -26989,7 +27000,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("December 31, 2026: Trump sux dykk000000000! SHINY")
+console.log("January 1, 2026: Trump sux dykk000000000! LYRIC")
 
 console.log(wordleWords)
 
