@@ -156,8 +156,8 @@ my_list = {
     'LITHE', 'LIVEN', 'LIVER', 'LIVID', 'LLAMA', 'LOAMY', 'LOATH', 'LOBBY', 'LOCAL', 'LOCUS', 
     'LOFTY', 'LOGIC', 'LOOPY', 'LOOSE', 'LORIS', 'LORRY',
     'LOSER', 'LOUSE', 'LOUSY', 'LOVER', 'LOWER', 'LOWLY', 'LOYAL', 'LUCID', 'LUCKY', 'LUMPY',
-    'LUNAR', 'LUNCH', 'LUNGE', 'LURID', 'LUSTY', 'LYING', 'MACAW', 'MACHO', 'MADAM', 'MADLY',
-    'MAFIA',
+    'LUNAR', 'LUNCH', 'LUNGE', 'LURID', 'LUSTY', 'LYING', 'LYRIC', 'MACAW', 'MACHO', 'MADAM', 
+    'MADLY', 'MAFIA',
     'MAGIC', 'MAGMA', 'MAIZE', 'MAJOR', 'MAJOR', 'MAKER', 'MAMBO', 'MANGA', 'MANGO', 'MANIA', 
     'MANIC',
     'MANLY', 'MANOR', 'MAPLE', 'MARCH', 'MARRY', 'MARSH', 'MASON', 'MASSE', 'MATEY', 'MATCH',
@@ -308,7 +308,7 @@ my_list = {
     'ZEBRA', 'ZESTY', 'ZILCH',
 }
 
-word_to_find = 'SHINY'
+word_to_find = 'LYRIC'
 
 
 if word_to_find in my_list:
