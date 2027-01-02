@@ -26970,7 +26970,7 @@ export const wordleWords = [
         guess_6: null,
       },
       { word: "LYRIC",  
-        gameDate: "1/1/26",
+        gameDate: "1/1/27",
         myScore: 3,
         wordNumber: 2022,
         guess_1: "STEAL",
@@ -27000,7 +27000,7 @@ console.log("August 4, 2025, Jackwagon. Dickerson. Eff On Off Guyo.")
 console.log("August 7, 2025, CORAL hits! Now what? Scion? Rinse? Caste? But CORAL HITS!")
 console.log("August 9, 2025, Mom: Hello" )
 console.log("August 9, 2025, Mom: Hello, Again!" )
-console.log("January 1, 2026: Trump sux dykk000000000! LYRIC")
+console.log("January 1, 2027: Trump sux dykk000000000! LYRIC")
 
 console.log(wordleWords)
 
